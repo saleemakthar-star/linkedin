@@ -1,0 +1,10 @@
+Product Owner
+Job ID,Title,Company,Location,Workplace Type,Salary,Summary,Posted,Source
+900000001,Sample Product Owner,Example Bank,"Dallas, TX",Remote,"$150,000 - $170,000","Sample row only. Replace this file with the real snapshot.",Today,Format example
+900000002,Sample Product Owner,Example Mutual,"Austin, TX",Hybrid,,Sample hybrid row used to show the importer.,3 days ago,Format example
+
+Other Agile Roles
+Job ID,Title,Company,Location,Workplace Type,Salary,Summary,Posted
+900000003,Sample Scrum Master,Example Labs,Remote,Remote,$120000,Sample remote scrum master.,2 hours ago
+900000004,Sample Program Manager,Example Labs,"Plano, TX",Hybrid,"$160,000+",Sample program manager.,2026-11-01
+900000005,Sample Project Manager,Example Labs,"Chicago, IL",On-site,Not listed,Sample on-site row.,yesterday
