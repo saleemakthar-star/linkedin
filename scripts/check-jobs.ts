@@ -89,4 +89,15 @@ assert.equal(kpis(portland.jobs).onsite, 1)
 const onlyPortland = filterJobs(portland.jobs, { q: '', category: '', work: '', location: '', tab: '', priority: 'Portland OR' })
 assert.equal(onlyPortland.length, 2)
 
+const run = normalizeSnapshot({
+  updatedAt: '2026-11-28T22:30:00.000Z',
+  jobs: [
+    { tab: 'Product Owner', fields: { Title: 'Seen now', 'Posted date': '2026-11-27 (1 day ago)', 'First seen': '2026-11-28 4:30 PM CT' } },
+    { tab: 'Product Owner', fields: { Title: 'Seen earlier', 'Posted date': '2026-11-28 (2 hours ago)', 'First seen': '2026-11-28 1:35 PM CT' } },
+  ],
+})
+assert.equal(kpis(run.jobs).fresh, 1)
+assert.equal(run.jobs[0].isNew, true)
+assert.equal(run.jobs[1].isNew, false)
+
 console.log('job snapshot checks passed')

@@ -126,7 +126,7 @@ export function JobsPage() {
           <Kpi label="Portland metro" value={String(stats.portland)} note="Portland, Beaverton, Hillsboro, Vancouver WA" />
           <Kpi label="Remote / hybrid / on-site" value={`${stats.remote} / ${stats.hybrid} / ${stats.onsite}`} note="Workplace mix" />
           <Kpi label="Pay listed" value={String(stats.pay)} note="Roles with a salary or range" />
-          <Kpi label="New today" value={String(stats.fresh)} note="Posted today, or within hours" />
+          <Kpi label="New this run" value={String(stats.fresh)} note="First seen in this snapshot" />
         </section>
 
         <section className="grid gap-4 lg:grid-cols-2">

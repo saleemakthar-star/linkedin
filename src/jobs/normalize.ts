@@ -135,6 +135,21 @@ export function isNewPosting(posted: string, updatedAt: string | null) {
   return postedDay === new Date(updated).toISOString().slice(0, 10)
 }
 
+function centralStamp(value: string) {
+  const match = value.match(/(\d{4}-\d{2}-\d{2})\s+(\d{1,2}):(\d{2})\s*(AM|PM)\s*CT/i)
+  if (!match) return null
+  let hour = Number(match[2]) % 12
+  if (match[4].toUpperCase() === 'PM') hour += 12
+  const hh = String(hour).padStart(2, '0')
+  return new Date(`${match[1]}T${hh}:${match[3]}:00-06:00`).toISOString()
+}
+
+export function isNewThisRun(posted: string, updatedAt: string | null, firstSeen: string) {
+  const seen = firstSeen.trim()
+  if (seen) return centralStamp(seen) === updatedAt
+  return isNewPosting(posted, updatedAt)
+}
+
 export function hasPay(salary: string) {
   const text = salary.trim().toLowerCase()
   if (!text) return false
@@ -201,7 +216,8 @@ export function normalizeSnapshot(input: unknown, updatedAtOverride?: string | n
     const nested = obj.fields && typeof obj.fields === 'object' ? asRecord(obj.fields) : {}
     const fields = Object.keys(nested).length ? nested : asRecord(obj)
     const job = jobFromFields(fields, tab, index)
-    job.isNew = isNewPosting(job.postedLabel, updatedAt)
+    const firstSeen = fields['First seen'] ?? ''
+    job.isNew = isNewThisRun(job.postedLabel, updatedAt, firstSeen)
     return job
   })
   return { updatedAt, jobs }

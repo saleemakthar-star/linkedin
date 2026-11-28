@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T20:00:00.000Z",
-  "source": "jobs_snapshot_9c1c.txt",
+  "updatedAt": "2026-11-28T22:30:00.000Z",
+  "source": "jobs_snapshot_5f6b.txt",
   "jobs": [
     {
       "tab": "Product Owner",
@@ -34,6 +34,23 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4470529652/",
         "First seen": "2026-11-28 12:33 PM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Denver, CO",
+        "Company": "H&P",
+        "Title": "Product Owner, Senior",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-11-28 (3 hours ago)",
+        "Short summary": "Since 1920, Helmerich and Payne has been the industry’s most trusted partner in drilling productivity and reliability. We strive to continually lead with our Core Values that enable employees to develop on their H&P Journey. 5+ years of experience in Product Ownership, Product Management, Software Engineering, Systems Enginee; Focus: Scrum, CSPO, Agile, user stories, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4479163621/",
+        "First seen": "2026-11-28 4:30 PM CT"
       }
     },
     {
@@ -313,6 +330,40 @@
       "fields": {
         "Priority": "Portland OR",
         "Work Type": "Remote",
+        "Location": "Portland, OR",
+        "Company": "Indero",
+        "Title": "Senior Project Manager - Dermatology/Rheumatology (USA)",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-11-28 (6 hours ago)",
+        "Short summary": "Projects Managers with experience in Dermatology and/or Rheumatology are crucial to the success of Clinical Trials managed by Indero. Great project managers go further than creating project plans and following up on tasks.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4453608566/",
+        "First seen": "2026-11-28 4:30 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Portland, OR",
+        "Company": "WSP in the U.S.",
+        "Title": "Technical Project Manager, Civil Engineer",
+        "Role Category": "Project Manager",
+        "Salary": "$147,150 - $235,000",
+        "Posted date": "2026-11-28 (4 hours ago)",
+        "Short summary": "Job Description This Opportunity WSP is seeking a Technical Project Manager, Civil Engineer to join our Washington transportation team. Tasks include responsibility for the overall performance of assigned project(s) that are moderate and larger size/complexity and regional in scope, and includes oversight for financial, technical, client satisfaction, quality, safety, and schedule. Focus: Agile.",
+        "Sponsorship note": "authorized to work in the United States.",
+        "Direct link": "https://www.linkedin.com/jobs/view/4461919053/",
+        "First seen": "2026-11-28 4:30 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
         "Location": "Portland, OR / Remote, USA",
         "Company": "The Standard",
         "Title": "Scrum Master IV",
@@ -332,6 +383,40 @@
         "Work Type": "On-site",
         "Location": "Beaverton, OR",
         "Company": "Nike",
+        "Title": "Lead Program Manager, Sustainability Compliance – Product and Claims",
+        "Role Category": "Program Manager",
+        "Salary": "Not listed",
+        "Posted date": "2026-11-19 (Workday start date; still open and can-apply as of 2026-11-28)",
+        "Short summary": "Lead Program Manager, Sustainability Compliance (Beaverton, OR): integrate regulatory interpretation, business requirements, technology design and execution across product data, labeling, marketplace and legal partners; run multiple programs with governance, risk/dependency tracking and visibility against fixed regulatory deadlines. Salary is not listed on the public posting. Verified open on Nike's Workday board (Job ID R-97639).",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Lead-Program-Manager--Sustainability-Compliance---Product-and-Claims_R-97639",
+        "First seen": "2026-11-28 4:30 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "On-site",
+        "Location": "Beaverton, OR",
+        "Company": "Nike",
+        "Title": "Principal Technical Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "Not listed",
+        "Posted date": "2026-11-13 (Workday start date; still open and can-apply as of 2026-11-28)",
+        "Short summary": "Principal Technical Product Manager, Platform Governance (Beaverton, OR): lead product development for governance of Nike's managed cloud and developer platform (1,750+ cloud accounts across AWS, Azure, GCP, Alibaba), turning policy, SDLC controls and audit evidence into platform capabilities; needs deep public-cloud and infrastructure-as-code fluency. Salary is not listed on the public posting. Verified open on Nike's Workday board (Job ID R-96620).",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Principal-Technical-Product-Manager_R-96620-1",
+        "First seen": "2026-11-28 4:30 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "On-site",
+        "Location": "Beaverton, OR",
+        "Company": "Nike",
         "Title": "Principal Technical Program Manager",
         "Role Category": "Program Manager",
         "Salary": "Not listed",
@@ -340,6 +425,40 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Principal-Technical-Program-Manager_R-88766",
         "First seen": "2026-11-28 2:00 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "On-site",
+        "Location": "Beaverton, OR",
+        "Company": "Nike",
+        "Title": "Principal Technical Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "Not listed",
+        "Posted date": "2026-11-23 (Workday start date; still open and can-apply as of 2026-11-28)",
+        "Short summary": "Principal TPM in Nike Consumer Product & Innovation (Beaverton, OR): lead complex, strategic programs end to end across cross-functional teams, including risk, issue and dependency management, with demonstrated experience in an agile program model and digital/technology transformation. Single touchpoint for the program and partner to peer program managers in other geographies. Workday labels it a non-remote posting. Salary is not listed on the public posting. Verified open on Nike's Workday board (Job ID R-97145).",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Principal-Technical-Program-Manager_R-97145-1",
+        "First seen": "2026-11-28 4:30 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "On-site",
+        "Location": "Beaverton, OR",
+        "Company": "Nike",
+        "Title": "Senior Principal Technical Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "Not listed",
+        "Posted date": "2026-11-16 (Workday start date; still open and can-apply as of 2026-11-28)",
+        "Short summary": "Senior Principal Technical Product Manager in CP&I (Beaverton, OR): senior individual contributor shaping product vision, strategy and roadmaps for digital products across Product Innovation, Merchandising, Design and Product Creation; owns ambiguous cross-functional problems from discovery through delivery and adoption. Salary is not listed on the public posting. Verified open on Nike's Workday board (Job ID R-96344).",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://nike.wd1.myworkdayjobs.com/nke/job/Beaverton-Oregon/Senior-Principal-Technical-Product-Manager_R-96344",
+        "First seen": "2026-11-28 4:30 PM CT"
       }
     },
     {
@@ -449,6 +568,74 @@
       "fields": {
         "Priority": "Other",
         "Work Type": "Remote",
+        "Location": "New York, NY",
+        "Company": "Hired by Matrix, Inc",
+        "Title": "Technical Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$51.85/hr - $51.85/hr",
+        "Posted date": "2026-11-28 (17 hours ago)",
+        "Short summary": "At-a-Glance: Join a global financial institution as Technical Project Manager focusing on delivering a high-visibility client experience. Position Type: Contract Hybrid (must be on-site 4 days a week) Assignment expected to extend into Q2 2027 Required: Experience in financial services. 3-5 years of experience as a digital product manager, product owner, business analyst, or equivalent in; Focus: Scrum, Agile,...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4490004747/",
+        "First seen": "2026-11-28 4:30 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "New York, NY",
+        "Company": "Major League Baseball (MLB)",
+        "Title": "Product Manager, Fan Data",
+        "Role Category": "Product Manager",
+        "Salary": "$110,000 - $135,000",
+        "Posted date": "2026-11-27 (1 day ago)",
+        "Short summary": "Major League Baseball is looking for a Product Manager, Fan Data in the Fan Data Platform group to help us achieve our mission of creating the best fan experience in professional sports and leveraging the awesome storytelling power of baseball. In this role, you will focus on enhancing the foundational Fan Data Platform that centralizes all MLB Fan Data in one single platform, enabling use cases across hundreds...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4476699655/",
+        "First seen": "2026-11-28 4:30 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Dallas, TX",
+        "Company": "Topgolf",
+        "Title": "Product Manager, Mobile",
+        "Role Category": "Product Manager",
+        "Salary": "",
+        "Posted date": "2026-11-28 (4 hours ago)",
+        "Short summary": "The Product Manager, Mobile shapes the strategy, roadmap, a value delivery of the Topgolf app, setting direction for how offerings and initiatives from across the business come to life on mobile. You'll partner closely with mobile product domain team members, and collaborate cross-functionally with other teams and departments to deliver a great mobile experience for our guests. 4+ years experience in a product...",
+        "Sponsorship note": "authorized to work in the U.S.",
+        "Direct link": "https://www.linkedin.com/jobs/view/4471682367/",
+        "First seen": "2026-11-28 4:30 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Seattle, WA",
+        "Company": "DAT Freight & Analytics",
+        "Title": "Technical Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "$138,160 - $184,919",
+        "Posted date": "2026-11-28 (9 hours ago)",
+        "Short summary": "You'll partner with engineering to make sure the auth building blocks, libraries, APIs, access tokens, and internal testing patterns, are standardized, well-documented, and easy for other teams to adopt correctly. Drive continuous discovery alongside Product, Engineering, and Compliance, to surface a prioritized, well-documented roadmap. Focus: stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4488455386/",
+        "First seen": "2026-11-28 4:30 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
         "Location": "United States (Remote)",
         "Company": "GovCIO",
         "Title": "Scrum Master (Remote)",
@@ -551,125 +738,6 @@
       "fields": {
         "Priority": "Other",
         "Work Type": "Hybrid",
-        "Location": "Indianapolis, IN",
-        "Company": "OneAmerica Financial",
-        "Title": "Scrum Master Sr",
-        "Role Category": "Scrum Master",
-        "Salary": "Not listed",
-        "Posted date": "2026-11-28 (6 hours ago)",
-        "Short summary": "Senior Scrum Master in OneAmerica’s EPMO, supporting enterprise initiatives in a hybrid Agile and waterfall delivery model. The posting says the role is hybrid in Indianapolis, IN, with occasional travel back to CA, IN, or ME offices as needed. Experience as a Scrum Master or Agile delivery practitioner is required; insurance IT or systems experience is a plus. Pay is listed only as salary band 06C, with no dollar range in the public posting. Associates may not work remotely from New York.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4488441485/",
-        "First seen": "2026-11-28 1:15 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Hybrid",
-        "Location": "Issaquah, WA",
-        "Company": "Robert Half",
-        "Title": "Sr Program Manager",
-        "Role Category": "Program Manager",
-        "Salary": "Not listed",
-        "Posted date": "Recent (date not listed in the public snippet)",
-        "Short summary": "Senior Program Manager, posted by Robert Half, to lead a coordinated technology roadmap of multiple applications for a power-generation and utility client. The program uses a 90-day delivery model focused on getting a minimum viable product into production each quarter. The posting describes a hybrid/remote arrangement at the Issaquah HQ, with travel up to 30%.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4457985283/",
-        "First seen": "2026-11-28 1:15 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Hybrid",
-        "Location": "New York, NY",
-        "Company": "S&P Global",
-        "Title": "Scrum Master",
-        "Role Category": "Scrum Master",
-        "Salary": "$140,000 - $160,000",
-        "Posted date": "2026-11-28 (6 hours ago)",
-        "Short summary": "Same S&P Dow Jones Indices Scrum Master requisition as the Princeton posting, listed here for the New York, NY office. Anticipated base salary is $140,000–$160,000, plus an annual incentive. The public posting does not explicitly say remote or hybrid; LinkedIn listed it under both Remote and Hybrid filters.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4487398240/",
-        "First seen": "2026-11-28 1:15 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Hybrid",
-        "Location": "Newark, NJ",
-        "Company": "Lensa (Broadridge Financial Solutions)",
-        "Title": "Tech Business Analyst/Scrum Master (CONTRACT) Hybrid - Flexible Options",
-        "Role Category": "Scrum Master",
-        "Salary": "$70/hr - $80/hr",
-        "Posted date": "2026-11-24 (4 days ago)",
-        "Short summary": "Contract Technical Business Analyst and Scrum Master for Broadridge in Newark, NJ, posted via Lensa: elicit requirements and serve as servant leader for Scrum teams. Hybrid is 2 days a week in the Newark office. Requires about 10+ years as a technical business analyst and 5+ years as a Scrum Master, with CSM/PSM preferred and Jira/Confluence experience. Pay is listed at $70–$80 per hour.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4251285051/",
-        "First seen": "2026-11-28 1:15 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Hybrid",
-        "Location": "Pittsburgh, PA",
-        "Company": "UPMC",
-        "Title": "Associate Release Train Engineer (Hybrid)- Pittsburgh, PA",
-        "Role Category": "Scrum Master",
-        "Salary": "Not listed",
-        "Posted date": "2026-11-27 (1 day ago)",
-        "Short summary": "Hybrid Associate RTE at UPMC Health Plan, leading an Agile Release Train through PI preparation, facilitation, and delivery, and coaching ART leaders and Scrum Masters. Monday–Friday daylight hours, combining work from home and the Pittsburgh office. Requires 2+ years as a Scrum Master or in Agile program management, 6+ years of professional experience, and at least one SAFe certification. Act 34 is a Pennsylvania background check, not a security clearance. No salary is listed.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4477314899/",
-        "First seen": "2026-11-28 1:15 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Hybrid",
-        "Location": "Princeton, NJ",
-        "Company": "S&P Global",
-        "Title": "Scrum Master",
-        "Role Category": "Scrum Master",
-        "Salary": "$140,000 - $160,000",
-        "Posted date": "2026-11-28 (6 hours ago)",
-        "Short summary": "Scrum Master on S&P Dow Jones Indices’ Technology Governance & Delivery Enablement team, using agile and lean portfolio practices to improve technology delivery. Anticipated base salary is $140,000–$160,000, plus an annual incentive. The public posting does not explicitly say remote or hybrid; LinkedIn listed it under both filters and posted it to the Princeton, NJ office. A companion posting of the same requisition is listed in New York.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4487393435/",
-        "First seen": "2026-11-28 1:15 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Hybrid",
-        "Location": "Seattle, WA",
-        "Company": "Nordstrom",
-        "Title": "Program Manager 2 - FC Inventory Positioning - HYBRID",
-        "Role Category": "Program Manager",
-        "Salary": "Not listed",
-        "Posted date": "2026-11-27 (1 day ago)",
-        "Short summary": "Hybrid Program Manager 2 in Nordstrom Inventory Positioning, leading 2–3 workstreams that place inventory across the fulfillment network, including planning calendars, GWP placement, and vendor exemptions. Requires 3–5+ years in program or project management; supply-chain, merchandising, or inventory-planning experience and Tableau/SQL are pluses. No salary is listed in the public posting.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4245753350/",
-        "First seen": "2026-11-28 1:15 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Hybrid",
         "Location": "Sunnyvale, CA",
         "Company": "CrowdStrike",
         "Title": "Program Manager III, Engineering (Hybrid)",
@@ -696,6 +764,142 @@
         "Short summary": "Hybrid Scrum Master Associate Director guiding cross-functional technology teams in Scrum and Agile, while also managing plans, timelines, budgets, risks, and reporting. DTCC uses a 3-days-onsite / 2-days-remote model (Tuesdays, Wednesdays, and a third team day). Requires 8+ years as a Scrum Master, Agile delivery, or technology project manager, a CSM or PMI-ACP (or equivalent), and experience in a regulated environment is preferred.",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4488477337/",
+        "First seen": "2026-11-28 1:15 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Indianapolis, IN",
+        "Company": "OneAmerica Financial",
+        "Title": "Scrum Master Sr",
+        "Role Category": "Scrum Master",
+        "Salary": "Not listed",
+        "Posted date": "2026-11-28 (6 hours ago)",
+        "Short summary": "Senior Scrum Master in OneAmerica’s EPMO, supporting enterprise initiatives in a hybrid Agile and waterfall delivery model. The posting says the role is hybrid in Indianapolis, IN, with occasional travel back to CA, IN, or ME offices as needed. Experience as a Scrum Master or Agile delivery practitioner is required; insurance IT or systems experience is a plus. Pay is listed only as salary band 06C, with no dollar range in the public posting. Associates may not work remotely from New York.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4488441485/",
+        "First seen": "2026-11-28 1:15 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Newark, NJ",
+        "Company": "Lensa (Broadridge Financial Solutions)",
+        "Title": "Tech Business Analyst/Scrum Master (CONTRACT) Hybrid - Flexible Options",
+        "Role Category": "Scrum Master",
+        "Salary": "$70/hr - $80/hr",
+        "Posted date": "2026-11-24 (4 days ago)",
+        "Short summary": "Contract Technical Business Analyst and Scrum Master for Broadridge in Newark, NJ, posted via Lensa: elicit requirements and serve as servant leader for Scrum teams. Hybrid is 2 days a week in the Newark office. Requires about 10+ years as a technical business analyst and 5+ years as a Scrum Master, with CSM/PSM preferred and Jira/Confluence experience. Pay is listed at $70–$80 per hour.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4251285051/",
+        "First seen": "2026-11-28 1:15 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Princeton, NJ",
+        "Company": "S&P Global",
+        "Title": "Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "$140,000 - $160,000",
+        "Posted date": "2026-11-28 (6 hours ago)",
+        "Short summary": "Scrum Master on S&P Dow Jones Indices’ Technology Governance & Delivery Enablement team, using agile and lean portfolio practices to improve technology delivery. Anticipated base salary is $140,000–$160,000, plus an annual incentive. The public posting does not explicitly say remote or hybrid; LinkedIn listed it under both filters and posted it to the Princeton, NJ office. A companion posting of the same requisition is listed in New York.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4487393435/",
+        "First seen": "2026-11-28 1:15 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "New York, NY",
+        "Company": "Memorial Sloan Kettering Cancer Center",
+        "Title": "Program Manager - Therapeutics Accelerator",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-11-28 (2 hours ago)",
+        "Short summary": "Exciting Opportunities at MSK: Program Manager -Therapeutics Accelerator At Memorial Sloan Kettering Cancer Center (MSK), we are united by a singular mission: ending cancer for life. The Program Manager, Therapeutics Accelerator will drive strategic planning, operational execution, and stakeholder engagement across a portfolio of translational research and drug development programs. Focus: stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4488436079/",
+        "First seen": "2026-11-28 4:30 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "New York, NY",
+        "Company": "S&P Global",
+        "Title": "Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "$140,000 - $160,000",
+        "Posted date": "2026-11-28 (6 hours ago)",
+        "Short summary": "Same S&P Dow Jones Indices Scrum Master requisition as the Princeton posting, listed here for the New York, NY office. Anticipated base salary is $140,000–$160,000, plus an annual incentive. The public posting does not explicitly say remote or hybrid; LinkedIn listed it under both Remote and Hybrid filters.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4487398240/",
+        "First seen": "2026-11-28 1:15 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Pittsburgh, PA",
+        "Company": "UPMC",
+        "Title": "Associate Release Train Engineer (Hybrid)- Pittsburgh, PA",
+        "Role Category": "Scrum Master",
+        "Salary": "Not listed",
+        "Posted date": "2026-11-27 (1 day ago)",
+        "Short summary": "Hybrid Associate RTE at UPMC Health Plan, leading an Agile Release Train through PI preparation, facilitation, and delivery, and coaching ART leaders and Scrum Masters. Monday–Friday daylight hours, combining work from home and the Pittsburgh office. Requires 2+ years as a Scrum Master or in Agile program management, 6+ years of professional experience, and at least one SAFe certification. Act 34 is a Pennsylvania background check, not a security clearance. No salary is listed.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4477314899/",
+        "First seen": "2026-11-28 1:15 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Issaquah, WA",
+        "Company": "Robert Half",
+        "Title": "Sr Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "Not listed",
+        "Posted date": "Recent (date not listed in the public snippet)",
+        "Short summary": "Senior Program Manager, posted by Robert Half, to lead a coordinated technology roadmap of multiple applications for a power-generation and utility client. The program uses a 90-day delivery model focused on getting a minimum viable product into production each quarter. The posting describes a hybrid/remote arrangement at the Issaquah HQ, with travel up to 30%.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4457985283/",
+        "First seen": "2026-11-28 1:15 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Seattle, WA",
+        "Company": "Nordstrom",
+        "Title": "Program Manager 2 - FC Inventory Positioning - HYBRID",
+        "Role Category": "Program Manager",
+        "Salary": "Not listed",
+        "Posted date": "2026-11-27 (1 day ago)",
+        "Short summary": "Hybrid Program Manager 2 in Nordstrom Inventory Positioning, leading 2–3 workstreams that place inventory across the fulfillment network, including planning calendars, GWP placement, and vendor exemptions. Requires 3–5+ years in program or project management; supply-chain, merchandising, or inventory-planning experience and Tableau/SQL are pluses. No salary is listed in the public posting.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4245753350/",
         "First seen": "2026-11-28 1:15 PM CT"
       }
     }
