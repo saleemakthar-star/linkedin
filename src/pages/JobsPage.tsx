@@ -108,7 +108,7 @@ export function JobsPage() {
             </p>
           </div>
           <p className="mt-4 max-w-2xl text-[#f6f1e6]/75">
-            Roles posted in the last 24 hours. Product Owner listings and other Agile roles. Portland metro roles are listed first — Portland, Beaverton, Hillsboro, and Vancouver, WA — then remote, hybrid, and on-site.
+            Roles posted in the last 48 hours. Product Owner listings and other Agile roles. Portland metro roles are listed first — Portland, Beaverton, Hillsboro, and Vancouver, WA — then remote, hybrid, and on-site.
           </p>
         </div>
       </section>
@@ -122,7 +122,7 @@ export function JobsPage() {
         ) : null}
 
         <section aria-label="Snapshot totals" className="grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
-          <Kpi label="Total roles" value={String(stats.total)} note="Posted in the last 24 hours" />
+          <Kpi label="Total roles" value={String(stats.total)} note="Posted in the last 48 hours" />
           <Kpi label="Portland metro" value={String(stats.portland)} note="Portland, Beaverton, Hillsboro, Vancouver WA" />
           <Kpi label="Remote / hybrid / on-site" value={`${stats.remote} / ${stats.hybrid} / ${stats.onsite}`} note="Workplace mix" />
           <Kpi label="Pay listed" value={String(stats.pay)} note="Roles with a salary or range" />

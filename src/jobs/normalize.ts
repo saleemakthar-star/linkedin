@@ -144,9 +144,22 @@ function centralStamp(value: string) {
   return new Date(`${match[1]}T${hh}:${match[3]}:00-06:00`).toISOString()
 }
 
+function centralDay(iso: string) {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Chicago',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(new Date(iso))
+}
+
 export function isNewThisRun(posted: string, updatedAt: string | null, firstSeen: string) {
   const seen = firstSeen.trim()
-  if (seen) return centralStamp(seen) === updatedAt
+  if (seen) {
+    const seenAt = centralStamp(seen)
+    if (!seenAt || !updatedAt) return false
+    return centralDay(seenAt) === centralDay(updatedAt)
+  }
   return isNewPosting(posted, updatedAt)
 }
 
