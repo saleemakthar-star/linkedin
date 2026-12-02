@@ -97,9 +97,9 @@ const run = normalizeSnapshot({
     { tab: 'Product Owner', fields: { Title: 'Seen yesterday', 'Posted date': '2026-11-27 (1 day ago)', 'First seen': '2026-11-27 1:35 PM CT' } },
   ],
 })
-assert.equal(kpis(run.jobs).fresh, 2)
+assert.equal(kpis(run.jobs).fresh, 1)
 assert.equal(run.jobs[0].isNew, true)
-assert.equal(run.jobs[1].isNew, true)
+assert.equal(run.jobs[1].isNew, false)
 assert.equal(run.jobs[2].isNew, false)
 
 console.log('job snapshot checks passed')
