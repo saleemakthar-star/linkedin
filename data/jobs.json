@@ -1,7 +1,24 @@
 {
-  "updatedAt": "2026-12-02T22:43:00.000Z",
+  "updatedAt": "2026-12-03T15:30:00.000Z",
   "source": "jobs_snapshot.txt",
   "jobs": [
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Atlanta, GA",
+        "Company": "Huntington National Bank",
+        "Title": "Enterprise Developer Portal - Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-02 11:29 PM CT (10 hours ago)",
+        "Short summary": "Key Responsibilities Own the content and scope of the Unified Developer Experience Portal, deciding which APIs, integration products, data, documentation, and onboarding guides must be surfaced to maximize the adoption of the portfolio products. Define the developer experience by creating personas, user journeys, and information structure, and design the portal’s user interface (UI) and user experience (UX)....",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497896556/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
     {
       "tab": "Product Owner",
       "fields": {
@@ -109,6 +126,23 @@
       "fields": {
         "Priority": "Other",
         "Work Type": "Remote",
+        "Location": "Bolingbrook, IL",
+        "Company": "Ulta Beauty",
+        "Title": "Sr Product Owner, Cart & Checkout",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-03 8:29 AM CT (1 hour ago)",
+        "Short summary": "THE IMPACT YOU CAN MAKE: The Sr Product Owner, Cart & Checkout, leads product ownership and execution for Ulta Beauty’s digital Bottom Funnel experience, with a focus on online Cart and Checkout across web, app and agentic commerce channels. The Sr Product Owner independently manages initiatives from discovery through launch, translates product strategy into a prioritized backlog, and drives cross-functional...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4489936784/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
         "Location": "Charlotte, NC",
         "Company": "Infosys",
         "Title": "Commercial Lending Product Owner",
@@ -119,6 +153,23 @@
         "Sponsorship note": "Mentions sponsorship/visa: to work for any employer in the United States without employer-based visa sponsorship are welcome to apply. Infosys is unable to provide immigration sponso",
         "Direct link": "https://www.linkedin.com/jobs/view/4487810978/",
         "First seen": "2026-12-02 9:32 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Charlotte, NC",
+        "Company": "Honeywell Technologies",
+        "Title": "S4 Product Owner Innovation to Order",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-02 12:29 PM CT (21 hours ago)",
+        "Short summary": "You will own, manage, and prioritize the Team Backlog, ensuring user stories, defects, and enablers are clearly defined, ordered by business value, and ready for delivery by the Agile team. You will work closely with the S4 Product Manager, business stakeholders, process owners, and delivery teams to ensure the team understands business priorities, customer needs, and functional requirements. 3+ years of...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4488628154/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -143,6 +194,23 @@
       "fields": {
         "Priority": "Other",
         "Work Type": "Remote",
+        "Location": "Cincinnati, OH",
+        "Company": "Western & Southern Financial Group",
+        "Title": "Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-02 10:29 AM CT (23 hours ago)",
+        "Short summary": "We do not offer remote work nor do we assist with relocation.* Join Western & Southern – Somewhere You Want to Be Western & Southern is somewhere to grow, lead, win and do good for others. A Day in the Life of a Product Owner, Producer Portal As a Product Owner Level 2, you will shape and deliver the Producer self service website experience that aligns customer needs with business goals. Focus: Scrum, Agile,...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4486077045/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
         "Location": "Columbus, OH",
         "Company": "CSM Technologies",
         "Title": "Product Owner - Agentic AI",
@@ -153,6 +221,40 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4497036766/",
         "First seen": "2026-12-02 9:32 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Dallas, TX",
+        "Company": "The Depository Trust & Clearing Corporation (DTCC)",
+        "Title": "Product Owner Senior Associate",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-02 12:29 PM CT (21 hours ago)",
+        "Short summary": "The Product Owner will translate strategic objectives into actionable requirements, manage the product backlog, and drive delivery through Agile squads. This role requires balancing user experience, operational efficiency, regulatory considerations, and enterprise integration requirements while championing the voice of the customer throughout the product lifecycle. Focus: Scrum, Kanban, Agile, backlog,...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4473035878/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Denver, CO",
+        "Company": "EchoStar Corporation",
+        "Title": "Senior IT Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-03 6:29 AM CT (3 hours ago)",
+        "Short summary": "The Senior IT Product Owner leads the technical strategy and delivery for enterprise Customer Care Applications serving business units such as BOOST and DISHTV. 3 years of experience in technical product ownership, software engineering, or IT product management; Focus: Agile, backlog, user stories.",
+        "Sponsorship note": "Mentions sponsorship/visa: s must be willing to participate in at least one in-person interview. Visa sponsorship not available for this role. Minimum Requirements Minimum Education:",
+        "Direct link": "https://www.linkedin.com/jobs/view/4489055130/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -211,6 +313,23 @@
       "fields": {
         "Priority": "Other",
         "Work Type": "Remote",
+        "Location": "Fort Wayne, IN",
+        "Company": "Lincoln Financial",
+        "Title": "Sr Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "$106,875 - $171,000",
+        "Posted date": "2026-12-02 7:29 PM CT (14 hours ago)",
+        "Short summary": "Product Owner to lead an agile development team which sits in the Admin Systems Value Stream within the Retirement Plan Services business. In this role, you will join a value stream product team and will be responsible for defining and prioritizing a product backlog focused on one of our admin systems. 3 - 5+ Years of experience in Product Ownership, Product Management, Business Analysis, Project Management;...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497875611/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
         "Location": "Fort Worth, TX",
         "Company": "American Airlines",
         "Title": "Product Owner/Sr Product Owner, Technology Products",
@@ -255,6 +374,23 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4495432361/",
         "First seen": "2026-12-02 4:43 PM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Greater Houston",
+        "Company": "Priority Power",
+        "Title": "Sr. Product Owner - Commercial Applications",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-02 4:29 PM CT (17 hours ago)",
+        "Short summary": "Description Job Location: Houston, TX (Galleria Area) Directly Reports To: Director, Commercial Applications Who We Are Priority Power is the energy partner delivering the systems, expertise, and execution, required to power enterprise growth. Our Vision To be the most trusted and capable integrated energy partner in the United States -delivering strategy, infrastructure, and execution at the speed ambitious...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4459587635/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -313,6 +449,23 @@
       "fields": {
         "Priority": "Other",
         "Work Type": "Remote",
+        "Location": "Indianapolis, IN",
+        "Company": "Huntington National Bank",
+        "Title": "Enterprise Developer Portal - Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-02 11:29 PM CT (10 hours ago)",
+        "Short summary": "Key Responsibilities Own the content and scope of the Unified Developer Experience Portal, deciding which APIs, integration products, data, documentation, and onboarding guides must be surfaced to maximize the adoption of the portfolio products. Define the developer experience by creating personas, user journeys, and information structure, and design the portal’s user interface (UI) and user experience (UX)....",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497889947/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
         "Location": "Jersey City, NJ",
         "Company": "Arch Insurance Group Inc.",
         "Title": "Senior Product Owner - Hybrid (Jersey City, Raleigh, Hartford)",
@@ -323,6 +476,40 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4494567212/",
         "First seen": "2026-12-02 9:32 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Lafayette, LA",
+        "Company": "CGI",
+        "Title": "Senior Product Owner *",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-02 11:29 PM CT (10 hours ago)",
+        "Short summary": "Position Description CGI is seeking a product owner to guide products supporting single family acquisitions, custody, and the secondary market. The role owns product backlog priorities, works with business and technology teams to shape features, and helps ensure product changes meet customer needs and business objectives. Focus: Agile, backlog, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497895674/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Louisville, KY",
+        "Company": "Humana",
+        "Title": "Senior Product Owner – Technical",
+        "Role Category": "Product Owner",
+        "Salary": "$124,800.00/yr - $171,600.00/yr",
+        "Posted date": "2026-12-03 8:29 AM CT (1 hour ago)",
+        "Short summary": "The Senior Product Owner - Technical plays a key role in advancing the Enterprise Quality Engineering transformation strategy by leading the evolution of the EQE+ Platform and related platform engineering initiatives. The Senior Product Owner - Technical is responsible for defining, prioritizing, and managing the product backlog for the EQE+ Platform and associated Platform Quality Engineering solutions. 5+ years...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4488269189/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -353,10 +540,27 @@
         "Role Category": "Product Owner",
         "Salary": "$100,000 to $130,000",
         "Posted date": "2026-12-01 5:22 PM CT",
-        "Short summary": "About The Role As a Product Owner / Product Manager , you will make an impact by driving the vision, strategy, delivery, and operational success of business-critical capabilities within a global life sciences environment. You will serve as the primary point of accountability for the product, partnering closely with business stakeholders, engineering teams, and leadership to deliver solutions that create...",
+        "Short summary": "About The Role As a Product Owner / Product Manager, you will make an impact by driving the vision, strategy, delivery, and operational success of business-critical capabilities within a global life sciences environment. You will serve as the primary point of accountability for the product, partnering closely with business stakeholders, engineering teams, and leadership to deliver solutions that create...",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4496675394/",
         "First seen": "2026-12-02 9:32 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Minneapolis, MN",
+        "Company": "Inspire Medical Systems",
+        "Title": "Digital Product Owner - Mobile",
+        "Role Category": "Product Owner",
+        "Salary": "$95,000—$125,000 USD",
+        "Posted date": "2026-12-02 5:29 PM CT (16 hours ago)",
+        "Short summary": "Position Summary The Digital Product Owner is accountable for maximizing the value delivered by one or more agile product teams. The role partners daily with design, engineering, systems, architecture, quality, regulatory, cybersecurity, privacy, data, operations, vendors, and business stakeholders to deliver usable, reliable, secure, and compliant digital capabilities. Focus: Scrum, Agile, backlog, user stories,...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497843774/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -574,7 +778,7 @@
         "Role Category": "Product Owner",
         "Salary": "",
         "Posted date": "2026-12-01 1:30 PM CT",
-        "Short summary": "Role: Senior Product Owner Location: Richmond , VA Required Qualifications 8+ years of overall IT experience. 8+ years of experience as a Product Owner, Business Analyst, or in a similar product management role. 8+ years of experience as a Product Owner, Business Analyst, or in a similar product management role; Focus: Scrum, Kanban, Agile, backlog, user stories, stakeholder management.",
+        "Short summary": "Role: Senior Product Owner Location: Richmond, VA Required Qualifications 8+ years of overall IT experience. 8+ years of experience as a Product Owner, Business Analyst, or in a similar product management role. 8+ years of experience as a Product Owner, Business Analyst, or in a similar product management role; Focus: Scrum, Kanban, Agile, backlog, user stories, stakeholder management.",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4497045704/",
         "First seen": "2026-12-02 9:32 AM CT"
@@ -591,7 +795,7 @@
         "Role Category": "Product Owner",
         "Salary": "",
         "Posted date": "2026-12-01 9:28 AM CT",
-        "Short summary": "If so, then the IT and Digital Product Owner II position might be for you. Who You Are As an IT and Digital Product Owner II , you are our customer facing user experience champion. 2+ years of experience in product ownership or product management 2+ years of experience with Agile me; Focus: Scrum, Kanban, Agile, user stories.",
+        "Short summary": "If so, then the IT and Digital Product Owner II position might be for you. Who You Are As an IT and Digital Product Owner II, you are our customer facing user experience champion. 2+ years of experience in product ownership or product management 2+ years of experience with Agile me; Focus: Scrum, Kanban, Agile, user stories.",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4489198492/",
         "First seen": "2026-12-02 9:32 AM CT"
@@ -687,6 +891,23 @@
       "fields": {
         "Priority": "Other",
         "Work Type": "Remote",
+        "Location": "Tallahassee, FL",
+        "Company": "RTX",
+        "Title": "I4.0 Technical Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-02 9:29 AM CT (1 day ago)",
+        "Short summary": "This role requires strong product leadership, hands-on execution discipline, excellent communication, and the ability to align diverse stakeholders around a common roadmap. Knowledge of the CORE Operating System and prior experience working in operations or supply chain is required. 7 years experience; Focus: Scrum, Agile, stakeholder management.",
+        "Sponsorship note": "authorized to work in the U.S. without the company’s immigration sponsorship now or in the future. The company",
+        "Direct link": "https://www.linkedin.com/jobs/view/4489162482/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
         "Location": "West Des Moines, IA",
         "Company": "Farmers Mutual Hail Insurance",
         "Title": "Product Owner",
@@ -697,6 +918,23 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4492808516/",
         "First seen": "2026-12-02 4:43 PM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "West Des Moines, IA",
+        "Company": "Sammons Financial Group Companies",
+        "Title": "Sr. Product Owner - Life Insurance Illustrations",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-03 7:29 AM CT (2 hours ago)",
+        "Short summary": "What You Can Expect In This Role We’re hiring a Senior Product Owner – Illustrations! We’re looking for a Senior Product Owner to help lead the capabilities and processes behind our Life Insurance Illustration experience, including innovative Point of Sale (POS) and Inforce Illustration software. Focus: Scrum, Agile, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4461297751/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -722,6 +960,40 @@
         "Priority": "Portland OR",
         "Work Type": "Remote",
         "Location": "Beaverton, OR",
+        "Company": "Nike",
+        "Title": "Principal Technical Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "",
+        "Posted date": "2026-12-02 5:29 PM CT (16 hours ago)",
+        "Short summary": "Our CP&I Technical Product Management team is looking for a Principal Technical Product Manager to own and evolve critical digital products and capabilities that power Nike's product creation engine — spanning Product Innovation, Merchandising, Design, and Product Creation. You build a multi-year product vision with the discipline to deliver measurable outcomes one quarter at a time. Focus: SAFe, Scrum, Kanban,...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497842764/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Beaverton, OR",
+        "Company": "Tektronix",
+        "Title": "Service Readiness Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-03 6:29 AM CT (3 hours ago)",
+        "Short summary": "You own service readiness end to end — the service plan, the capital behind it, the parts, documentation, training and test systems that deliver it, and the call on whether a product is ready to release. You will inherit an established portfolio of Tektronix instrument and probe programs, with the standard work, the global depot network and the relationships already in place, and the autonomy to decide how the...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4464636719/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Beaverton, OR",
         "Company": "JE Dunn Construction",
         "Title": "Traveling Concrete Project Manager- Self Perform (AFG)",
         "Role Category": "Project Manager",
@@ -731,6 +1003,23 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4489657173/",
         "First seen": "2026-12-02 9:32 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Gresham, OR",
+        "Company": "U.S. Bank",
+        "Title": "ATM Deposit Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "",
+        "Posted date": "2026-12-02 11:29 PM CT (10 hours ago)",
+        "Short summary": "Bank are customer obsessed in driving product visioning, planning and development to deliver on our human + digital product strategy and staying one step ahead of evolving economic, technological, and customer needs. As a Product Manager, you will: Identify, analyze and interpret business data using various kinds of techniques to meet business needs and requirements. Focus: SAFe, Agile.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497897504/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -773,6 +1062,57 @@
         "Priority": "Portland OR",
         "Work Type": "Remote",
         "Location": "Hillsboro, OR",
+        "Company": "SSOE Group",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$115,000 – $140,000 per year",
+        "Posted date": "2026-12-03 5:29 AM CT (4 hours ago)",
+        "Short summary": "By leveraging cutting-edge techniques and state-of-the-art software, we deliver industry-leading technology and innovative solutions from day one. This person will provide engineering project management for a portfolio of projects from the initial concept through startup. Focus: SAFe, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4446193450/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Hillsboro, OR",
+        "Company": "Skanska",
+        "Title": "Project Manager - Semiconductor",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-03 5:29 AM CT (4 hours ago)",
+        "Short summary": "Skanska is searching for a dynamic Project Manager to join our Advanced Technology team. The Project Manager manages the overall project direction, completion and financial outcome and administers both the owner and subcontractor relationships for assigned projects. 3+ years of experience maintaining or exceeding planned profit targets for projects; Focus: Agile.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4478912733/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Hillsboro, OR",
+        "Company": "Genentech",
+        "Title": "Sr Principal Project Manager - Capital (Design and Construction) Projects",
+        "Role Category": "Project Manager",
+        "Salary": "$156,700 to $290,900",
+        "Posted date": "2026-12-03 5:29 AM CT (4 hours ago)",
+        "Short summary": "You will have the opportunity to build manufacturing facilities that deliver life saving medicines to patients. The Opportunity As a project manager, within the capital delivery group, you will be responsible for leading large and/or complex facility/equipment improvement projects within our US manufacturing network as well as potentially at our international sites.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4498145251/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Hillsboro, OR",
         "Company": "JE Dunn Construction",
         "Title": "Traveling Concrete Project Manager- Self Perform (AFG)",
         "Role Category": "Project Manager",
@@ -782,6 +1122,23 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4489644848/",
         "First seen": "2026-12-02 9:32 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Lake Oswego, OR",
+        "Company": "DOWL",
+        "Title": "Senior Transportation & Structures Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-03 5:29 AM CT (4 hours ago)",
+        "Short summary": "Job Summary DOWL is seeking a technically proficient and business-savvy Senior Project Manager (Sr PM)to lead and deliver complex, multidisciplinary transportation projects within our Transportation & Structures practice. As a Sr PM, you’ll manage project execution, lead business development efforts, mentor junior staff, and build strong client relationships, all while maintaining a seller-doer mindset that...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4325321423/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -829,7 +1186,7 @@
         "Role Category": "Product Manager",
         "Salary": "$133,160 – $166,450 annually",
         "Posted date": "2026-12-02 12:43 PM CT",
-        "Short summary": "Actual compensation will be based on factors such as experience, education, training, certifications, qualifications, and geographic location. If you require a reasonable accommodation due to a disability during the hiring process. Focus: SAFe.",
+        "Short summary": "Actual compensation will be based on factors such as experience, education, training, certifications, qualifications, and geographic location. If you require a reasonable accommodation due to a disability during the hiring process, use the job posting. Focus: SAFe.",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4482031583/",
         "First seen": "2026-12-02 4:43 PM CT"
@@ -867,6 +1224,40 @@
         "Sponsorship note": "Mentions sponsorship/visa: kers who will need, now or in the future, PwC sponsorship through the H-1B lottery, except as set forth within the following policy: https://pwc",
         "Direct link": "https://www.linkedin.com/jobs/view/4497029953/",
         "First seen": "2026-12-02 9:32 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Portland, OR",
+        "Company": "Geosyntec Consultants",
+        "Title": "Environmental Remediation Project Manager – Geologist or Engineer",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-03 3:29 AM CT (6 hours ago)",
+        "Short summary": "Geosyntec has an exciting opportunity for an experienced Environmental Remediation Project Manager – Geologist or Engineer to join our Portland, Oregon office. This role is well-suited for a geologist, hydrogeologist, or engineer with consulting experience in the Pacific Northwest who has successfully led environmental investigation and remediation projects. Focus: stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4471955156/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Portland, OR",
+        "Company": "Aquent",
+        "Title": "IS Project Manager [AQ-29432]",
+        "Role Category": "Project Manager",
+        "Salary": "$34.00/hr - $38.00/hr",
+        "Posted date": "2026-12-03 7:29 AM CT (2 hours ago)",
+        "Short summary": "Partnering with Aquent, you will join a forward-thinking team at a leading healthcare organization dedicated to enhancing community well-being through advanced services and compassionate care. In this collaborative environment, you will guide diverse teams, streamline workflows, and ensure projects are delivered efficiently and cost-effectively. Focus: stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4495476991/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -943,6 +1334,57 @@
         "Priority": "Portland OR",
         "Work Type": "Remote",
         "Location": "Portland, OR",
+        "Company": "Carollo Engineers",
+        "Title": "Project Manager - Industrial Water",
+        "Role Category": "Project Manager",
+        "Salary": "$145,000 to $180,000 annually",
+        "Posted date": "2026-12-03 7:29 AM CT (2 hours ago)",
+        "Short summary": "An employee’s pay within the salary range will be based on several factors including, but limited to, relevant education, qualifications, certifications, experience, skills, seniority, geographic location, performance, and business or organizational needs. Other Compensation And Benefits Carollo is committed to providing employees with a competitive, comprehensive benefits program that provides the support...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4478984314/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Portland, OR",
+        "Company": "MWH",
+        "Title": "Project Manager (Water/Wastewater)",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-02 7:29 PM CT (14 hours ago)",
+        "Short summary": "(SCI), a wholly owned subsidiary of MWH Constructors, Inc., is seeking experienced Project Managers throughout Oregon to support and lead critical water and wastewater treatment plant construction projects for municipal and industrial clients. As Slayden continues to expand its project portfolio across Oregon, we are looking for experienced construction professionals statewide, with a particular focus on the...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4495440627/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Portland, OR",
+        "Company": "ENTRUST Solutions Group",
+        "Title": "Project Manager, PMO",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-02 6:29 PM CT (15 hours ago)",
+        "Short summary": "Project Manager - Telecom/SCADA *Must be located in or willing to relocate to Portland, OR area* Help drive the modernization of critical electric utility infrastructure. We’re looking for an experienced Project Manager to lead telecommunications, SCADA, fiber optic, and RTU replacement projects from planning through field execution and closeout.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496972914/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Portland, OR",
         "Company": "CorSource",
         "Title": "SCADA Project Manager",
         "Role Category": "Project Manager",
@@ -994,15 +1436,66 @@
         "Priority": "Portland OR",
         "Work Type": "Remote",
         "Location": "Portland, OR",
+        "Company": "Prime Electric",
+        "Title": "Senior Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-03 5:29 AM CT (4 hours ago)",
+        "Short summary": "Our experience and capabilities enable us to collaborate with clients throughout the entire lifecycle of their electrical systems, from pre-construction and design services to construction and maintenance. About The Role We are looking for an experienced Senior Project Manager to lead one of Stoner's outstanding teams!. Focus: stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4428104823/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Portland, OR",
         "Company": "Mass Transit magazine",
         "Title": "Senior Project Manager - Civil and Stations Lead",
         "Role Category": "Project Manager",
         "Salary": "",
         "Posted date": "2026-12-01 3:18 PM CT",
-        "Short summary": "The Senior Project Manager, Civil and Stations Lead for the TriMet TV Hwy Transit & Safety BRT Project requires advanced technical knowledge, engineering judgment, and multidisciplinary leadership skills to deliver complex heavy civil and transit infrastructure projects. More information about this regionally important project on the west side of the Portland Metro area can be found at...",
+        "Short summary": "The Senior Project Manager, Civil and Stations Lead for the TriMet TV Hwy Transit & Safety BRT Project requires advanced technical knowledge, engineering judgment, and multidisciplinary leadership skills to deliver complex heavy civil and transit infrastructure projects. More information about this regionally important project on the west side of the Portland Metro area can be found...",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4495104067/",
         "First seen": "2026-12-02 9:32 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Portland, OR",
+        "Company": "Lease Crutcher Lewis",
+        "Title": "SENIOR PROJECT MANAGER - HEALTHCARE",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-03 7:29 AM CT (2 hours ago)",
+        "Short summary": "About The Role Lease Crutcher Lewis is seeking an experienced Senior Project Manager to lead complex healthcare, hospital, and life science construction projects in the Portland market. In this role, you will have full responsibility for one large, multi-year, multi-million-dollar project or several small to mid-sized projects, guiding work from early sales and preconstruction through construction execution,...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4444371065/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Portland, OR",
+        "Company": "Twist Bioscience",
+        "Title": "Staff Project Manager, Custom Antibodies",
+        "Role Category": "Project Manager",
+        "Salary": "$158,000 - $190,000 USD",
+        "Posted date": "2026-12-03 4:29 AM CT (5 hours ago)",
+        "Short summary": "Reporting to the Director of Commercial Project Management, the Staff Project Manager, Custom Antibodies will coordinate multiple simultaneous projects for our high-throughput Antibody/IgG offerings. You will manage project execution from the initial inquiry through final delivery. 5+ years of experience leading scientific projects in a commercial setting, with a proven ability to m.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4489077810/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -1045,6 +1538,23 @@
         "Priority": "Portland OR",
         "Work Type": "Remote",
         "Location": "Portland, Oregon Metropolitan Area",
+        "Company": "MacDonald-Miller Facility Solutions",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$70,000.00/yr - $90,000.00/yr",
+        "Posted date": "2026-12-03 8:31 AM CT (58 minutes ago)",
+        "Short summary": "As the Northwest's leading mechanical contracting firm, we design, deliver, and service HVAC, plumbing, and automation system solutions for commercial buildings. We're looking for a Project Manager/Construction to oversee the successful execution of field projects — managing financials, risks, schedules, and people throughout the project lifecycle. Focus: SAFe.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4480720498/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Portland, Oregon Metropolitan Area",
         "Company": "The Fordy Group",
         "Title": "Project Manager",
         "Role Category": "Project Manager",
@@ -1067,7 +1577,7 @@
         "Role Category": "Program Manager",
         "Salary": "",
         "Posted date": "2026-12-02 6:18 AM CT",
-        "Short summary": "Benefits: 401(k) Program Manager - LIMS Onsite Work - Hillsboro, Oregon Estimated Duration: 3+ years, 09/14/2026 - 10/31/2029 We are looking for an experienced Program Manager to support the implementation of a new Laboratory Information Management System (LIMS) . The Program Manager will support the Senior Project Manager and focus on organizational change management, internal and external communications, team...",
+        "Short summary": "Benefits: 401(k) Program Manager - LIMS Onsite Work - Hillsboro, Oregon Estimated Duration: 3+ years, 09/14/2026 - 10/31/2029 We are looking for an experienced Program Manager to support the implementation of a new Laboratory Information Management System (LIMS). The Program Manager will support the Senior Project Manager and focus on organizational change management, internal and external communications, team...",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4495191336/",
         "First seen": "2026-12-02 9:32 AM CT"
@@ -1088,6 +1598,23 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4471560077/",
         "First seen": "2026-12-02 9:32 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Tualatin, OR",
+        "Company": "Lam Research",
+        "Title": "Program/Project Manager 5",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-03 4:29 AM CT (5 hours ago)",
+        "Short summary": "As the SPM Business Subject Matter Expert in Lam's Digital Transformation program, you'll help shape and deliver the roadmap for modernizing Lam's order fulfillment and execution capabilities. You'll be the voice of Order Fulfillment's System Project Managers (SPMs), who manage each system from customer order through build and shipment. Focus: Scrum, Agile, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4489011648/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -1139,6 +1666,23 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4490930299/",
         "First seen": "2026-12-02 9:32 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Remote",
+        "Location": "Vancouver, WA",
+        "Company": "Banfield Pet Hospital",
+        "Title": "Digital Growth Product Manager -Mars Veterinary Health",
+        "Role Category": "Product Manager",
+        "Salary": "$140,280-219,187",
+        "Posted date": "2026-12-02 6:29 PM CT (15 hours ago)",
+        "Short summary": "$140,280.00 - $219,187.50 Compensation is determined based on education, experience, and other relevant credentials. Why This Role Matters The Digital Growth Product Manager is responsible for identifying, defining, and delivering digital products and features that drive business growth and enhance the customer experience. 8+ years of experience in product management, preferably in a digital growth or B2B...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496987404/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -1339,7 +1883,7 @@
         "Role Category": "Scrum Master",
         "Salary": "",
         "Posted date": "2026-12-01 6:43 PM CT",
-        "Short summary": "The right candidate will facilitate Scrum practices and supports effective Agile delivery by ensuring ceremonies, workflows, and artifacts are executed consistently and efficiently. 3+ years of experience serving as a Scrum Master or Agile team facilitator Hands-on experience applyin; Focus: Scrum, CSM, Agile, backlog, stakeholder management.",
+        "Short summary": "The right candidate will facilitate Scrum practices and supports effective Agile delivery by ensuring ceremonies, workflows, and artifacts are executed consistently and efficiently. 3+ years of experience serving as a Scrum Master or Agile team facilitator Hands-on experience applyin; Focus: Scrum, CSM, Agile, backlog, user stories, stakeholder management.",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4497232691/",
         "First seen": "2026-12-02 4:43 PM CT"
@@ -1350,16 +1894,84 @@
       "fields": {
         "Priority": "Other",
         "Work Type": "Remote",
-        "Location": "Palo Alto, CA",
-        "Company": "ALTEN Technology USA",
-        "Title": "TPM, Release Management and Cloud Platform",
-        "Role Category": "Program Manager",
-        "Salary": "$145,000 - 161,000",
-        "Posted date": "2026-11-30 5:26 PM CT",
-        "Short summary": "With 3,000+ experts across North America, we partner with leading companies in aerospace, medical devices, robotics, automotive, commercial vehicles, EVs, rail, and more. As part of the global ALTEN Group—57,000+ engineers in 30 countries—we deliver across the entire product development cycle, from consulting to full project outsourcing. Focus: Agile, backlog, stakeholder management.",
+        "Location": "Denver, CO",
+        "Company": "Judi Health",
+        "Title": "Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "$92,000 USD",
+        "Posted date": "2026-12-03 8:29 AM CT (1 hour ago)",
+        "Short summary": "At Judi Health, we're deploying the infrastructure our country needs to deliver the healthcare we all deserve. Location: Hybrid 3 days a week in-office (NYC, Denver, CO or Charlotte, NC area) Position Summary We are seeking a skilled and passionate Scrum Master to support the development teams in applying agile practices effectively, with a focus on the Scrum framework. Focus: Scrum, CSM, Agile, backlog,...",
         "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4473563690/",
-        "First seen": "2026-12-01 9:35 AM CT"
+        "Direct link": "https://www.linkedin.com/jobs/view/4463544453/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Frisco, TX",
+        "Company": "Keurig Dr Pepper Inc.",
+        "Title": "Principal Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "$96,800 - $160,000",
+        "Posted date": "2026-12-02 5:29 PM CT (16 hours ago)",
+        "Short summary": "Job Overview: Keurig Dr Pepper is seeking a Principal Scrum Master who serves as a Lean-Agile leader. As a Principal Scrum Master, you will… Lead the implementation of the Scrum framework for complex to highly complex assignments. Focus: SAFe, Scrum, Kanban, Agile, PI planning, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497845752/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "New York, NY",
+        "Company": "Judi Health",
+        "Title": "Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "$92,000 USD",
+        "Posted date": "2026-12-02 9:29 AM CT (1 day ago)",
+        "Short summary": "At Judi Health, we're deploying the infrastructure our country needs to deliver the healthcare we all deserve. Location: Hybrid 3 days a week in-office (NYC, Denver, CO or Charlotte, NC area) Position Summary We are seeking a skilled and passionate Scrum Master to support the development teams in applying agile practices effectively, with a focus on the Scrum framework. Focus: Scrum, CSM, Agile, backlog,...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4463543416/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Orlando, FL",
+        "Company": "HTC Global Services",
+        "Title": "Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "",
+        "Posted date": "2026-12-02 11:29 PM CT (10 hours ago)",
+        "Short summary": "Job Description Job Title: Senior Scrum Master – E-Commerce / Digital Platforms Position Overview Support the delivery of large-scale digital commerce platforms powering customer-facing e-commerce websites and mobile applications. The Senior Scrum Master will facilitate Agile practices, coordinate cross-team activities and releases, remove delivery obstacles, and drive continuous improvement across engineering...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497113140/",
+        "First seen": "2026-12-03 9:29 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Portsmouth, NH",
+        "Company": "Cognizant",
+        "Title": "Agile Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "$70,000 to $117,000",
+        "Posted date": "2026-12-02 5:29 PM CT (16 hours ago)",
+        "Short summary": "About The Role As an Agile Scrum Master, you will make an impact by leading Agile delivery, facilitating Scrum practices, and helping teams deliver high-quality business outcomes. You will work collaboratively with product owners, delivery teams, stakeholders, and leadership to improve team performance, remove impediments, manage risks, and support Agile transformation. Focus: Scrum, Agile, backlog, stakeholder...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496976445/",
+        "First seen": "2026-12-03 9:29 AM CT"
       }
     },
     {
@@ -1394,23 +2006,6 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4497281744/",
         "First seen": "2026-12-02 4:43 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Hybrid",
-        "Location": "Lincoln, NE",
-        "Company": "Nelnet",
-        "Title": "Product Manager II- NBS",
-        "Role Category": "Product Manager",
-        "Salary": "$100,000-$120,000 annually",
-        "Posted date": "2026-11-30 5:06 PM CT",
-        "Short summary": "This position also develops strategic vision and product roadmaps with executive stakeholders, and works with product owners and development teams to deliver exceptional results. Works with Product Owners to confirm that the product backlog supports long-term vision. Focus: backlog, stakeholder management.",
-        "Sponsorship note": "Mentions sponsorship/visa: through in-office presence. Please note that we are unable to provide visa sponsorship for this position. To be considered, candidates must already be autho",
-        "Direct link": "https://www.linkedin.com/jobs/view/4478107433/",
-        "First seen": "2026-12-01 9:35 AM CT"
       }
     }
   ]
