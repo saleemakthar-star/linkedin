@@ -44,6 +44,7 @@ const ID_KEYS = ['id', 'jobid', 'linkedinid', 'linkedinjobid', 'jobpostingid']
 const URL_KEYS = ['url', 'link', 'joburl', 'applyurl', 'linkedinurl', 'directlink']
 const TAB_KEYS = ['tab', 'sourcetab', 'sheet', 'group']
 const PRIORITY_KEYS = ['priority']
+const NEW_RUN_KEYS = ['newthisrun']
 
 const CONSUMED = new Set([
   ...TITLE_KEYS,
@@ -58,6 +59,7 @@ const CONSUMED = new Set([
   ...URL_KEYS,
   ...TAB_KEYS,
   ...PRIORITY_KEYS,
+  ...NEW_RUN_KEYS,
 ])
 
 function normKey(value: string) {
@@ -221,7 +223,8 @@ export function normalizeSnapshot(input: unknown, updatedAtOverride?: string | n
     const fields = Object.keys(nested).length ? nested : asRecord(obj)
     const job = jobFromFields(fields, tab, index)
     const firstSeen = fields['First seen'] ?? ''
-    job.isNew = isNewThisRun(job.postedLabel, updatedAt, firstSeen)
+    const markedNew = /^(yes|true|1)$/i.test(fields['New this run'] ?? '')
+    job.isNew = markedNew || isNewThisRun(job.postedLabel, updatedAt, firstSeen)
     return job
   })
   return { updatedAt, jobs }

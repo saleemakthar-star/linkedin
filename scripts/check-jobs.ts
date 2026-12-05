@@ -102,4 +102,13 @@ assert.equal(run.jobs[0].isNew, true)
 assert.equal(run.jobs[1].isNew, false)
 assert.equal(run.jobs[2].isNew, false)
 
+const marked = normalizeSnapshot({
+  updatedAt: '2026-12-05T15:32:00.000Z',
+  jobs: [
+    { tab: 'Product Owner', fields: { Title: 'Carried in', 'First seen': '2026-12-02 9:32 AM CT', 'New this run': 'yes' } },
+  ],
+})
+assert.equal(marked.jobs[0].isNew, true)
+assert.equal(marked.jobs[0].extras.some((extra) => extra.label === 'New this run'), false)
+
 console.log('job snapshot checks passed')
