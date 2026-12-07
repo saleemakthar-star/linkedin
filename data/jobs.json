@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T22:41:00.000Z",
+  "updatedAt": "2026-12-07T22:40:00.000Z",
   "source": "jobs_snapshot.txt",
   "jobs": [
     {
@@ -17,6 +17,23 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4489841149/",
         "First seen": "2026-12-06 4:41 PM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Columbus, OH",
+        "Company": "CSM Technologies",
+        "Title": "Product Owner - Agentic AI",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 8:35 AM CT (8 hours ago)",
+        "Short summary": "Key Responsibilities - Define the Agentic AI product vision, roadmap, MVP scope, priorities, success measures and business outcomes. - Own epics, features, user stories, acceptance criteria, Definition of Done and backlog prioritization in Jira; support PI and sprint planning. Focus: Scrum, Agile, PI planning, backlog, user stories.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4499265444/",
+        "First seen": "2026-12-07 4:40 PM CT"
       }
     },
     {
@@ -43,7 +60,7 @@
         "Work Type": "Remote",
         "Location": "Grand Rapids, MI",
         "Company": "Corewell Health",
-        "Title": "Agile Product Owner Pharmacy Product",
+        "Title": "Agile Product Owner  Pharmacy Product",
         "Role Category": "Product Owner",
         "Salary": "",
         "Posted date": "2026-12-05 4:33 PM CT (1 day ago)",
@@ -160,6 +177,23 @@
       "fields": {
         "Priority": "Other",
         "Work Type": "Remote",
+        "Location": "Minneapolis, MN",
+        "Company": "Provation",
+        "Title": "Sr. Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 4:42 AM CT (5 hours ago)",
+        "Short summary": "The Sr Product Owner plays a critical role in ensuring that a product or feature is developed with a focus on delivering value to the customer and the business. Stakeholder Communication: Act as the primary point of contact between the development team and stakeholders; communicate progress, changes, and updates regularly. Focus: Agile, backlog, user stories, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4430108160/",
+        "First seen": "2026-12-07 9:50 AM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
         "Location": "Phoenix, AZ",
         "Company": "Sprouts Farmers Market",
         "Title": "Senior Technical Product Owner- Supply Chain",
@@ -170,6 +204,23 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4498869993/",
         "First seen": "2026-12-06 4:41 PM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Phoenix, AZ",
+        "Company": "Provation",
+        "Title": "Sr. Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 4:42 AM CT (5 hours ago)",
+        "Short summary": "The Sr Product Owner plays a critical role in ensuring that a product or feature is developed with a focus on delivering value to the customer and the business. Stakeholder Communication: Act as the primary point of contact between the development team and stakeholders; communicate progress, changes, and updates regularly. Focus: Agile, backlog, user stories, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4430102215/",
+        "First seen": "2026-12-07 9:50 AM CT"
       }
     },
     {
@@ -220,25 +271,24 @@
         "Short summary": "In this role, you will collaborate with the R&D team to develop and bring to market new solution components in the field of AI-Powered Application Understanding and Impact Analysis. As a foundational pillar of our Product team, you will ensure absolute clarity and transparency by maintaining a meticulously organized backlog and executing regular refinement sessions in accordance with our Quality Management...",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4439452187/",
-        "First seen": "2026-12-04 12:18 PM CT",
-        "New this run": "yes"
+        "First seen": "2026-12-04 12:18 PM CT"
       }
     },
     {
-      "tab": "Other Agile Roles",
+      "tab": "Product Owner",
       "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Beaverton, OR",
-        "Company": "Nike",
-        "Title": "Principal Technical Product Manager",
-        "Role Category": "Product Manager",
-        "Salary": "",
-        "Posted date": "2026-12-04 11:25 PM CT (17 hours ago)",
-        "Short summary": "Our CP&I Technical Product Management team is looking for a Principal Technical Product Manager to own and evolve critical digital products and capabilities that power Nike's product creation engine — spanning Product Innovation, Merchandising, Design, and Product Creation. You build a multi-year product vision with the discipline to deliver measurable outcomes one quarter at a time. Focus: SAFe, Scrum, Kanban,...",
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Chicago, IL",
+        "Company": "Aon",
+        "Title": "Product Owner - Claims Client Experience",
+        "Role Category": "Product Owner",
+        "Salary": "$116,800 to $186,800 annually",
+        "Posted date": "2026-12-06 6:42 PM CT (15 hours ago)",
+        "Short summary": "Claims Client Experience is an essential product within this framework, providing the claims journey straight to clients through Aon Meridian, Aon's consolidated client portal. The platform enables organizations to report losses, track claim activity, manage claim documentation, and access meaningful insights that support better risk decisions. Focus: SAFe, Scrum, CSPO, Agile, backlog, user stories.",
         "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4497842764/",
-        "First seen": "2026-12-03 9:29 AM CT"
+        "Direct link": "https://www.linkedin.com/jobs/view/4499213266/",
+        "First seen": "2026-12-07 9:50 AM CT"
       }
     },
     {
@@ -263,33 +313,16 @@
       "fields": {
         "Priority": "Portland OR",
         "Work Type": "Remote",
-        "Location": "Hillsboro, OR",
-        "Company": "Planar",
-        "Title": "Product Manager",
-        "Role Category": "Product Manager",
-        "Salary": "",
-        "Posted date": "2026-12-04 6:29 PM CT (15 hours ago)",
-        "Short summary": "The role will manage products and/or product lines across the product lifecycle (inbound and outbound), collaborate with cross-functional teams, and develop the market needs of customers and channel partners. Focus: stakeholder management.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4498843424/",
-        "First seen": "2026-12-05 9:32 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Hillsboro, OR",
+        "Location": "Beaverton, OR",
         "Company": "JE Dunn Construction",
         "Title": "Traveling Project Manager, Advanced Industries",
         "Role Category": "Project Manager",
         "Salary": "",
-        "Posted date": "2026-12-05 4:23 AM CT (12 hours ago)",
+        "Posted date": "2026-12-06 4:30 PM CT (1 day ago)",
         "Short summary": "Role Summary The Project Manager 1 will provide overall direction and leadership for an entire project or a portion of a larger, more complex project in concert with the Project Superintendent. This position will fully implement and manage the operation and administration of the project. Focus: stakeholder management.",
         "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4437308649/",
-        "First seen": "2026-12-05 4:31 PM CT"
+        "Direct link": "https://www.linkedin.com/jobs/view/4437319346/",
+        "First seen": "2026-12-07 4:40 PM CT"
       }
     },
     {
@@ -297,33 +330,16 @@
       "fields": {
         "Priority": "Portland OR",
         "Work Type": "Remote",
-        "Location": "Hubbard, OR",
-        "Company": "Potelco Inc",
-        "Title": "Senior EPC Project Manager",
+        "Location": "Lake Oswego, OR",
+        "Company": "Core & Main",
+        "Title": "Project Manager (Non-Tech)",
         "Role Category": "Project Manager",
-        "Salary": "$170,000-$200,000 per year",
-        "Posted date": "2026-12-05 5:26 AM CT (4 hours ago)",
-        "Short summary": "seeks a great Senior Project Manager to join the team in Hubbard, OR or Sumner, WA. The Senior Project Manager leads engineering, procurement, and construction (EPC) projects for high-voltage transmission, distribution, and substation work, from project award through closeout. Focus: stakeholder management.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4474526653/",
-        "First seen": "2026-12-05 9:32 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Portland, OR",
-        "Company": "Amazon",
-        "Title": "Accounting Program Manager, Digital Finance & Business Integration",
-        "Role Category": "Program Manager",
         "Salary": "",
-        "Posted date": "2026-12-05 8:21 AM CT (1 hour ago)",
-        "Short summary": "Description Amazon has an immediate opening for an Accounting Program Manager to join our Finance and Business Integration (FBI) team. In this role, the candidate will be part of a team that collaborates with business finance and technical teams to deliver world class solutions that are highly scalable, secure, and flexible. Focus: stakeholder management.",
+        "Posted date": "2026-12-07 1:30 PM CT (3 hours ago)",
+        "Short summary": "Assemble project teams, assign individual responsibilities, develop project schedules and is responsible for determining and acquiring resources needed. Major Tasks, Responsibilities And Key Accountabilities Reviews project business case to ensure accurate costs and internal labor are identified. 2-5 years of experience in a related field; certification is required in some areas OR MS/MA and genera...",
         "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4455795835/",
-        "First seen": "2026-12-05 9:32 AM CT"
+        "Direct link": "https://www.linkedin.com/jobs/view/4499408762/",
+        "First seen": "2026-12-07 4:40 PM CT"
       }
     },
     {
@@ -383,74 +399,6 @@
         "Priority": "Portland OR",
         "Work Type": "Remote",
         "Location": "Portland, OR",
-        "Company": "HDR",
-        "Title": "Principal Project Manager - Transportation",
-        "Role Category": "Project Manager",
-        "Salary": "",
-        "Posted date": "2026-12-04 7:27 PM CT (14 hours ago)",
-        "Short summary": "This isn’t just a job, it’s a chance to lead progress, drive meaningful impact, and leave a legacy of smarter, more connected transportation networks. Focus: stakeholder management.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4497590703/",
-        "First seen": "2026-12-05 9:32 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Portland, OR",
-        "Company": "Energy Trust of Oregon",
-        "Title": "Program Manager - Portland Solar Access Program",
-        "Role Category": "Program Manager",
-        "Salary": "$88,800- $112,800",
-        "Posted date": "2026-12-05 8:30 AM CT (54 minutes ago)",
-        "Short summary": "Position: Program Manager – Portland Solar Access Program Reports to: Sr. We believe every person and their lived experience is integral to building a vibrant culture and delivering effective services to all customers we serve. 5 years of experience in renewable energy or energy efficiency, preferably in program administration; Focus: SAFe.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4491017296/",
-        "First seen": "2026-12-05 9:32 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Portland, OR",
-        "Company": "Central City Concern",
-        "Title": "Project Manager",
-        "Role Category": "Project Manager",
-        "Salary": "$89,000 - $115,000",
-        "Posted date": "2026-12-04 5:25 PM CT (16 hours ago)",
-        "Short summary": "Project Manager | Central City Concern | Portland, OR Strategy only matters if it turns into results. As a Project Manager on our Strategic Implementation and Governance team, you'll lead projects that move Central City Concern's organizational strategy forward. Focus: Agile, stakeholder management.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4496138905/",
-        "First seen": "2026-12-05 9:32 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Portland, OR",
-        "Company": "Jobot",
-        "Title": "Project Manager - Heavy Civil",
-        "Role Category": "Project Manager",
-        "Salary": "$120,000.00/yr - $150,000.00/yr",
-        "Posted date": "2026-12-05 3:26 AM CT (6 hours ago)",
-        "Short summary": "Job details: Build Portland’s transit, roadway and park projects with a union, minority owned crew that self performs. Salary: $120,000 - $150,000 per year A bit about us: We’re a Portland based heavy civil contractor and a state certified DBE/MBE firm, signatory to the union. Focus: backlog.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4497722811/",
-        "First seen": "2026-12-05 9:32 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Portland, OR",
         "Company": "David Evans and Associates, Inc.",
         "Title": "Project Manager - Portland",
         "Role Category": "Project Manager",
@@ -468,49 +416,15 @@
         "Priority": "Portland OR",
         "Work Type": "Remote",
         "Location": "Portland, OR",
-        "Company": "Multnomah County",
-        "Title": "Project Manager Represented",
+        "Company": "DCI Engineers",
+        "Title": "Senior Civil Engineering Project Manager",
         "Role Category": "Project Manager",
         "Salary": "",
-        "Posted date": "2026-12-05 1:23 PM CT (3 hours ago)",
-        "Short summary": "Are you an experienced Project Manager with the working knowledge of criminal justice systems in Oregon? The Project Manager drives these initiatives forward by expertly managing resources, timelines, and communications for projects accomplished primarily by the Department of County Assets (DCA) Information Technology division and DCJ resources as available. 3 years of experience in Project Management that...",
+        "Posted date": "2026-12-07 3:56 PM CT (34 minutes ago)",
+        "Short summary": "DCI Engineers is seeking a Senior Civil Engineering Project Manager in our Portland, OR office. You’ll apply your civil engineering degree and hands-on experience to lead complex building projects, mentor junior engineers, collaborate across teams, and develop lasting client relationships. 35+ years of experience , we’ve built a firm that challenges employees to step outside the box, provide.",
         "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4498921712/",
-        "First seen": "2026-12-05 4:31 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Portland, OR",
-        "Company": "Autodesk",
-        "Title": "Senior Product Manager, Project Intelligence - Autodesk Assistant",
-        "Role Category": "Product Manager",
-        "Salary": "",
-        "Posted date": "2026-12-04 5:29 PM CT (16 hours ago)",
-        "Short summary": "As product manager for product intelligence, you will own how the Assistant gets ahead of the work. You will define how it briefs people on what changed, flags risks, supports decisions and points to what needs attention next, grounded in the data customers connect and the context Autodesk already holds.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4497576853/",
-        "First seen": "2026-12-05 9:32 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Portland, OR",
-        "Company": "Affirm",
-        "Title": "Staff Product Manager, Credit & Pricing",
-        "Role Category": "Product Manager",
-        "Salary": "$230,000 - $290,000",
-        "Posted date": "2026-12-05 4:30 AM CT (5 hours ago)",
-        "Short summary": "The team works closely with design, engineering, and analytics to build scalable financial products that empower people to manage their money with confidence. Our role is to lead with clarity, support cross-functional execution, and champion the user in every decision. Focus: stakeholder management.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4472813184/",
-        "First seen": "2026-12-05 9:32 AM CT"
+        "Direct link": "https://www.linkedin.com/jobs/view/4444774262/",
+        "First seen": "2026-12-07 4:40 PM CT"
       }
     },
     {
@@ -524,7 +438,7 @@
         "Role Category": "Project Manager",
         "Salary": "",
         "Posted date": "2026-12-05 10:25 PM CT (18 hours ago)",
-        "Short summary": "DCI Engineers is seeking a Structural Engineering Project Manager in our Portland, OR office. You’ll apply your structural engineering degree and hands-on experience to lead complex building projects, mentor junior engineers, collaborate across teams, and develop lasting client relationships. 35+ years of experience, we’ve built a firm that challenges employees to step outside the box, provide.",
+        "Short summary": "DCI Engineers is seeking a Structural Engineering Project Manager in our Portland, OR office. You’ll apply your structural engineering degree and hands-on experience to lead complex building projects, mentor junior engineers, collaborate across teams, and develop lasting client relationships. 35+ years of experience , we’ve built a firm that challenges employees to step outside the box, provide.",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4491589113/",
         "First seen": "2026-12-06 4:41 PM CT"
@@ -535,50 +449,16 @@
       "fields": {
         "Priority": "Portland OR",
         "Work Type": "Remote",
-        "Location": "Portland, OR",
-        "Company": "Ichor Systems, Inc.",
-        "Title": "Technical Program Manager, Manufacturing Capabilities Deployment",
-        "Role Category": "Program Manager",
-        "Salary": "$131,500 to $223,600 per year",
-        "Posted date": "2026-12-05 8:30 AM CT (51 minutes ago)",
-        "Short summary": "Description JOB DESCRIPTION Ichor Systems has an immediate opening for a Technical Program Manager, located any of our Tualatin, OR, Sparks, NV or Fremont, CA locations. The Technical Program Manager (TPM) leads cross-functional programs to deploy and scale advanced manufacturing capabilities across global sites. 5+ years of experience in technical program management within manufacturing or industrial...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4489829307/",
-        "First seen": "2026-12-05 9:32 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
         "Location": "Portland, Oregon Metropolitan Area",
-        "Company": "Schrödinger",
-        "Title": "Product Manager, Materials Science AI and Machine Learning",
-        "Role Category": "Product Manager",
-        "Salary": "$200,000 - $275,000",
-        "Posted date": "2026-12-05 8:30 AM CT (1 hour ago)",
-        "Short summary": "Actual compensation package is dependent on a number of factors, including, for example, experience, education, degrees held, market data, and business needs. Focus: SAFe.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4475076508/",
-        "First seen": "2026-12-05 9:32 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Portland, Oregon Metropolitan Area",
-        "Company": "Haley & Aldrich",
-        "Title": "Project Manager, Environmental Engineer or Geologist",
+        "Company": "Tech Talent Link, Inc",
+        "Title": "IT Project Manager",
         "Role Category": "Project Manager",
-        "Salary": "$105,000 - $125,000 annually",
-        "Posted date": "2026-12-05 6:25 AM CT (3 hours ago)",
-        "Short summary": "Duties/Responsibilities In this position, you will: Lead day-to-day project execution with accountability for scope, schedule, budget, quality, and health and safety. Manage the full project life cycle, including scoping, cost estimating, proposal support, scheduling, subcontractor coordination, resource planning, and financial management. Focus: stakeholder management.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4456360758/",
-        "First seen": "2026-12-05 9:32 AM CT"
+        "Salary": "$70.00/hr - $80.00/hr",
+        "Posted date": "2026-12-07 12:28 PM CT (4 hours ago)",
+        "Short summary": "You will collaborate closely with cross-functional teams to manage budgets, timelines, resources, and risks, all while ensuring that technology solutions meet the needs of the company. Responsibilities Project Planning & Coordination: Lead and manage the end-to-end delivery of IT projects, including system integrations, software deployments, infrastructure upgrades, and technology improvements. 5 years of...",
+        "Sponsorship note": "Must be authorized to work in the US (sponsorship not stated)",
+        "Direct link": "https://www.linkedin.com/jobs/view/4498606617/",
+        "First seen": "2026-12-07 4:40 PM CT"
       }
     },
     {
@@ -596,23 +476,6 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4437320111/",
         "First seen": "2026-12-06 9:25 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Tualatin, OR",
-        "Company": "Lam Research",
-        "Title": "Technical Program Manager 3",
-        "Role Category": "Program Manager",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:21 AM CT (5 hours ago)",
-        "Short summary": "The impact you’ll make As a Technical Program Manager at Lam, you are not just overseeing projects – you’re orchestrating breakthroughs in support of [insert strategic initiative]. You’ll lead cross-functional teams through successful project execution blending your technical excellence with strategic planning to deliver new or upgraded products. 5+ years of experience; or Master’s degree with 3+ years’...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4489592485/",
-        "First seen": "2026-12-05 9:32 AM CT"
       }
     },
     {
@@ -638,40 +501,6 @@
         "Priority": "Portland OR",
         "Work Type": "Remote",
         "Location": "Vancouver, WA",
-        "Company": "ZoomInfo",
-        "Title": "Program Manager, GTM Programs",
-        "Role Category": "Program Manager",
-        "Salary": "$84,000—$132,000 USD",
-        "Posted date": "2026-12-05 11:22 AM CT (5 hours ago)",
-        "Short summary": "Overview As a Program Manager on our GTM Programs team, you will drive strategic programs that directly support the CRO's revenue priorities and operational excellence across the go-to-market organization. Backed by intelligent automation that eliminates administrative overhead, you'll spend your time where it matters most: shaping program strategy, aligning cross-functional executives, managing risk, and...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4483114262/",
-        "First seen": "2026-12-05 4:31 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Vancouver, WA",
-        "Company": "Apex Companies",
-        "Title": "Senior Traffic Project Manager",
-        "Role Category": "Project Manager",
-        "Salary": "",
-        "Posted date": "2026-12-05 5:26 AM CT (4 hours ago)",
-        "Short summary": "As we continue to expand, we're looking for high-performing professionals who are ready to lead, collaborate, innovate, and create impact. This role is eligible for a $20,000 sign-on bonus, subject to the terms and conditions of the Company's sign-on bonus program.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4456429343/",
-        "First seen": "2026-12-05 9:32 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Vancouver, WA",
         "Company": "DOWL",
         "Title": "Senior Transportation & Structures Project Manager",
         "Role Category": "Project Manager",
@@ -689,32 +518,15 @@
         "Priority": "Portland OR",
         "Work Type": "Remote",
         "Location": "Vancouver, WA",
-        "Company": "Banfield Pet Hospital",
-        "Title": "Technical Product Manager - Mars Veterinary Health",
-        "Role Category": "Product Manager",
-        "Salary": "",
-        "Posted date": "2026-12-05 12:24 PM CT (4 hours ago)",
-        "Short summary": "Why This Role Matters The Technical Product Manager (TPM) is the strategic anchor and technical translator responsible for designing, scaling, and driving the roadmap of the core platform capabilities that power our entire MVH product portfolio. You Will Live and exemplify the Five Principles of Mars, Inc. 4+ years of experience in a technical program or project management role; Focus: Agile, stakeholder management.",
+        "Company": "Apex Companies",
+        "Title": "Sr Civil Engineer/Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$140,000 USD",
+        "Posted date": "2026-12-06 9:30 AM CT (1 day ago)",
+        "Short summary": "As we continue to expand, we're looking for high-performing professionals who are ready to lead, collaborate, innovate, and create impact. This role is eligible for a $20,000 sign-on bonus, subject to the terms and conditions of the Company's sign-on bonus program. Focus: SAFe.",
         "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4464156965/",
-        "First seen": "2026-12-05 4:31 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Wilsonville, OR",
-        "Company": "Siemens EDA (Siemens Digital Industries Software)",
-        "Title": "Principal Product Manager - RTL-to-GDS Digital Implementation",
-        "Role Category": "Product Manager",
-        "Salary": "$154,200 to $277,600 annually",
-        "Posted date": "2026-12-05 8:38 AM CT (49 minutes ago)",
-        "Short summary": "Our customers use our tools to push the boundaries of technology and physics to deliver better products in the increasingly complex world of chip, board, and system design. As a Principal Product Manager, you will be responsible as the primary product owner for your product space, to grow revenue of target products by delivering value to well-defined market segments. 7 years of experience or more in EDA or...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4481649308/",
-        "First seen": "2026-12-05 9:32 AM CT"
+        "Direct link": "https://www.linkedin.com/jobs/view/4465068062/",
+        "First seen": "2026-12-07 9:50 AM CT"
       }
     },
     {
@@ -766,6 +578,108 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4456426394/",
         "First seen": "2026-12-06 9:25 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "Hybrid",
+        "Location": "Tualatin, OR",
+        "Company": "Applicantz",
+        "Title": "Supply Chain Program Manager (BOM)",
+        "Role Category": "Program Manager",
+        "Salary": "$75.00/hr - $81.82/hr",
+        "Posted date": "2026-12-07 10:28 AM CT (6 hours ago)",
+        "Short summary": "Top skills: SAP experience with strong Supply Chain and Manufacturing Operations knowledge Program/Project Management experience leading cross-functional initiatives and engineering change processes. Bachelor’s degree in supply chain management, Operations, Engineering, Business, Industrial Engineering, or related field with 8+ years of experience; or Master's degree with 6+ years of experience; or equivalent...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496487391/",
+        "First seen": "2026-12-07 4:40 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "On-site",
+        "Location": "Camas, WA",
+        "Company": "Fisher Investments",
+        "Title": "Information Security Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "$115,000 - $170,000",
+        "Posted date": "2026-12-07 7:38 AM CT (2 hours ago)",
+        "Short summary": "Overview Fisher Investments is looking for a Cyber Resilience & Assurance Program Manager to help establish and mature a strategic cybersecurity program. The Opportunity: You will have the unique opportunity to build a program from the ground up while partnering across the firm to develop assessment methodologies, governance frameworks, resilience exercises, executive reporting, and long-term strategies. 3+ years...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4466945054/",
+        "First seen": "2026-12-07 9:50 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "On-site",
+        "Location": "Camas, WA",
+        "Company": "Analog Devices",
+        "Title": "Tool Install Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$95,600 to $131,450",
+        "Posted date": "2026-12-06 9:38 AM CT (1 day ago)",
+        "Short summary": "You will partner cross-functionally with engineering, manufacturing, facilities, and external contractors to safely deliver world-class manufacturing capability—ensuring excellence in safety, quality, cost, schedule, and operational readiness. Actual wage offered may vary depending on work location, experience, education, training, external market data, internal pay equity, or other bona fide factors. 8+ years of...",
+        "Sponsorship note": "Not stated; export-control licensing may apply to non-US persons",
+        "Direct link": "https://www.linkedin.com/jobs/view/4473172305/",
+        "First seen": "2026-12-07 9:50 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "On-site",
+        "Location": "Portland, OR",
+        "Company": "CW Talent Strategies",
+        "Title": "Senior Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-06 5:31 PM CT (16 hours ago)",
+        "Short summary": "Job Overview: The Senior Project Manager position serves to lead other Project Managers in proactively transitioning a project from the design phase through construction with proper planning, monitoring, assessing risk, and effective communication. At the time of the job handoff from the Salesperson, the Project Manager will thoroughly review the proposal, contract, scope, estimate, drawings, and submittals to...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4499205261/",
+        "First seen": "2026-12-07 9:50 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Portland OR",
+        "Work Type": "On-site",
+        "Location": "Vancouver, WA",
+        "Company": "MasTec Industrial, a MasTec Company",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-06 9:38 AM CT (1 day ago)",
+        "Short summary": "Position Summary The Project Manager can run a standalone multi-craft, joint venture, or EPC project up to 100 Million dollars focused in the Mining industry. The Project Manager is responsible for overseeing project Safety, Quality, and all Project Controls required to lead the project. Focus: SAFe.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4483132336/",
+        "First seen": "2026-12-07 9:50 AM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Atlanta, GA",
+        "Company": "Ameris Bank",
+        "Title": "Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "",
+        "Posted date": "2026-12-06 (1 day ago)",
+        "Short summary": "Whether a customer wants to grow their business, buy a home, or feel confident in their retirement plan, they have a partner in Ameris Bank. The Scrum Master will help oversee scrum/kanban technology teams using Agile methodology best practices to ensure delivery success and good team morale. Focus: Scrum, Kanban, Agile.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4456004389/",
+        "First seen": "2026-12-07 4:40 PM CT"
       }
     },
     {
