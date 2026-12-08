@@ -1,41 +1,7 @@
 {
-  "updatedAt": "2026-12-08T00:24:00.000Z",
+  "updatedAt": "2026-12-08T02:57:00.000Z",
   "source": "jobs_snapshot.txt",
   "jobs": [
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Texas",
-        "Work Type": "Remote",
-        "Location": "Irving, TX",
-        "Company": "Gartner",
-        "Title": "MDM Product Owner (SQL)",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:36 PM CT (1 day ago)",
-        "Short summary": "About this role: Gartner is seeking an experienced Product Owner for Master Data Management within the Chief Data and Analytics Office. This role will be a Product Owner for Gartner’s Enterprise/Account customer data domains supporting process improvements, data management and execution of large- and small-scale initiatives. Focus: Scrum, Agile, backlog, user stories, stakeholder management.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4472514985/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Texas",
-        "Work Type": "Remote",
-        "Location": "Plano, TX",
-        "Company": "Hyundai Capital America",
-        "Title": "Digital Product Owner (Dealer Portal)",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:35 PM CT (1 day ago)",
-        "Short summary": "Job Description The Digital Product Owner manages the product backlog and delivery priorities to maximize business value. Responsibilities Backlog Ownership & Prioritization Gather and translate business requirements into user stories, acceptance criteria, and supporting artifacts. 5–7 years of experience in digital product management, business strategy, business analysis, or related; Focus: SAFe, Agile, backlog,...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4492234386/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
     {
       "tab": "Product Owner",
       "fields": {
@@ -68,23 +34,6 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.dice.com/job-detail/9b439e6e-0876-4adf-b421-5bd121e10753",
         "First seen": "2026-12-07 6:24 PM CT"
-      }
-    },
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Remote",
-        "Location": "Chicago, IL",
-        "Company": "Mars",
-        "Title": "Technical Product Owner, Consumer Care and Customer Service",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:37 PM CT (1 day ago)",
-        "Short summary": "Job Description: Technical Product Owner, Consumer Care and Customer Service At Mars Snacking, we're reimagining how consumers engage with our brands by transforming traditional customer service into a modern, intelligent, and highly connected consumer care experience. As the Technical Product Owner, Consumer Care and Customer Service, you will play a pivotal role in shaping and delivering the technology...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4489841149/",
-        "First seen": "2026-12-06 4:41 PM CT"
       }
     },
     {
@@ -126,101 +75,17 @@
       "fields": {
         "Priority": "Other",
         "Work Type": "Remote",
-        "Location": "Grand Rapids, MI",
-        "Company": "Corewell Health",
-        "Title": "Agile Product Owner Pharmacy Product",
+        "Location": "Greater Houston",
+        "Company": "Macquarie Group",
+        "Title": "Product Owner – Post-Trade Lifecycle Transformation",
         "Role Category": "Product Owner",
         "Salary": "",
-        "Posted date": "2026-12-05 4:33 PM CT (1 day ago)",
-        "Short summary": "Job Summary Under minimal supervision, an effective Product Owner (PO) has a significant role in maximizing the value produced by the agile team and ensuring stories meet the user's needs and comply with the Definition of Done. The product owner is responsible for Program Increment planning, Iteration execution, program execution, participation in inspect and adapt event as well as content authority for the teams...",
+        "Posted date": "2026-12-06 8:01 PM CT (1 day ago)",
+        "Short summary": "You will bring your insights and expertise to the task at hand and feel supported as you make your own kind of impact for a better future. Drive the engineering backlog from MVP through production and delivery at scale. Focus: backlog.",
         "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4497580852/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Remote",
-        "Location": "Greater Phoenix Area",
-        "Company": "Sprouts Healthy Communities Foundation",
-        "Title": "Senior Technical Product Owner- Supply Chain",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:33 PM CT (1 day ago)",
-        "Short summary": "Overview Job Description The Senior Technical Product Owner will play an important part in managing Sprouts’ product domains focusing on the end-to-end software lifecycle for Supply Chain Distribution and Transportation. This role works across multiple levels of stakeholders to prioritize and manage product features, coordinate with development teams, solve complex challenges, and ensure strategic alignment to...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4498906150/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Remote",
-        "Location": "Greater Phoenix Area",
-        "Company": "Sprouts Healthy Communities Foundation",
-        "Title": "Technical Product Owner- Supply Chain",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:34 PM CT (1 day ago)",
-        "Short summary": "Overview Job Description The Technical Product Owner will play an important part in managing Sprouts’ product domains focusing on the end-to-end software lifecycle for Supply Chain Distribution and Transportation. This role works across multiple levels of stakeholders to prioritize and manage product features, coordinate with development teams, solve complex challenges, and ensure strategic alignment to business...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4498896701/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Remote",
-        "Location": "Hartford, CT",
-        "Company": "Travelers",
-        "Title": "Agile Product Owner - Auto",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:37 PM CT (1 day ago)",
-        "Short summary": "The actual salary for this position will be determined by a number of factors, including the scope, complexity and location of the role; the skills, education, training, credentials and experience of the candidate; and other conditions of employment. As part of our comprehensive compensation and benefits program, employees are also eligible for performance-based cash incentive awards. Focus: Agile, backlog,...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4481963776/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Remote",
-        "Location": "Jacksonville, FL",
-        "Company": "FIS",
-        "Title": "Agile Product Owner Senior: Investment Accounting Value Stream Innovation Product Owners",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:33 PM CT (1 day ago)",
-        "Short summary": "If you are made a conditional offer of employment, you will be required to undergo a drug test. Focus: SAFe, Kanban, Agile, stakeholder management.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4498833444/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Remote",
-        "Location": "Jersey City, NJ",
-        "Company": "The Depository Trust & Clearing Corporation (DTCC)",
-        "Title": "Technical Product Owner Senior Associate",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:35 PM CT (1 day ago)",
-        "Short summary": "The Impact You Will Have In This Role As a Senior Associate Technical Product Owner for Foundational Capabilities within Asset Services, you will help translate business priorities into clear, executable product deliverables. You will lead product execution for assigned capabilities, translating business priorities into clear requirements and priorities and working across Product, Technology, Operations, Data,...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4490778314/",
-        "First seen": "2026-12-06 4:41 PM CT"
+        "Direct link": "https://www.linkedin.com/jobs/view/4482260233/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
       }
     },
     {
@@ -246,23 +111,6 @@
         "Priority": "Other",
         "Work Type": "Remote",
         "Location": "Phoenix, AZ",
-        "Company": "Sprouts Farmers Market",
-        "Title": "Senior Technical Product Owner- Supply Chain",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:34 PM CT (1 day ago)",
-        "Short summary": "Overview The Senior Technical Product Owner will play an important part in managing Sprouts’ product domains focusing on the end-to-end software lifecycle for Supply Chain Distribution and Transportation. This role works across multiple levels of stakeholders to prioritize and manage product features, coordinate with development teams, solve complex challenges, and ensure strategic alignment to business...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4498869993/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Remote",
-        "Location": "Phoenix, AZ",
         "Company": "Provation",
         "Title": "Sr. Product Owner",
         "Role Category": "Product Owner",
@@ -272,23 +120,6 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4430102215/",
         "First seen": "2026-12-07 9:50 AM CT"
-      }
-    },
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Remote",
-        "Location": "Phoenix, AZ",
-        "Company": "Sprouts Farmers Market",
-        "Title": "Technical Product Owner- Supply Chain",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:37 PM CT (1 day ago)",
-        "Short summary": "Overview The Technical Product Owner will play an important part in managing Sprouts’ product domains focusing on the end-to-end software lifecycle for Supply Chain Distribution and Transportation. This role works across multiple levels of stakeholders to prioritize and manage product features, coordinate with development teams, solve complex challenges, and ensure strategic alignment to business objectives. 3-5...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4498880378/",
-        "First seen": "2026-12-06 4:41 PM CT"
       }
     },
     {
@@ -312,6 +143,276 @@
       "tab": "Product Owner",
       "fields": {
         "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "SAI Systems Intl., Inc.",
+        "Title": "Cybersecurity Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 7:26 AM CT (Dice datePosted)",
+        "Short summary": "5+ years of experience in Product Ownership, Product Management, Business Analysis, program delivery, governance, risk management, or related experience. Experience working in a SAFe or scaled Agile environment and applying Agile practices to business, governance, risk, or operational initiatives. 5+ years of experience in Product Ownership, Product Management, Business Analysis, program delivery; Focus: SAFe,... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/8531ad55-b1e0-4a7f-9bae-06566cd10a39",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Tricascade Tech",
+        "Title": "Digital Product Owner/Scrum Master",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 11:45 AM CT (9 hours ago)",
+        "Short summary": "Digital Product Owner/Scrum Master Remote Must have healthcare/hospital background This leader is responsible for leading and executing digital product ownership and delivery to ensure alignment with organizational goals and objectives. Serves as a key decision-making partner with product managers and cross-functional stakeholders in developing and refining product strategy, roadmap planning, and requirements...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496806000/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Enterprise Solution Partners LLC",
+        "Title": "Lead Technical Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "$70 - $75 /hr",
+        "Posted date": "2026-12-07 10:50 AM CT (Dice datePosted)",
+        "Short summary": "Lead Technical Product Owner We are looking for an experienced Technical Product Owner to lead requirements, backlog management, and delivery across multiple teams. Responsibilities Lead product requirements, backlog management, and prioritisation across teams. Focus: SAFe, Scrum, CSPO, CSM, Agile, backlog. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/954e6955-6006-423e-b6c6-b5769507010b",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Enterprise Solution Partners LLC",
+        "Title": "Lead Technical Product Owner, CRM Integrations",
+        "Role Category": "Product Owner",
+        "Salary": "$65 - $70 /hr",
+        "Posted date": "2026-12-07 10:41 AM CT (Dice datePosted)",
+        "Short summary": "Lead Technical Product Owner, CRM Integrations We are looking for a Lead Technical Product Owner to manage the vision, roadmap, and backlog for CRM integrations. The role involves working with business teams, architects, and developers to define and deliver integrations between CRM and enterprise applications using APIs, batch processing, and event-driven pipelines. Focus: SAFe, Scrum, CSPO, CSM, Agile, backlog. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/802e3b03-2dcc-4f23-b803-ac6eb3ee31ed",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Point C",
+        "Title": "Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "$90,000 - $100,000 /yr",
+        "Posted date": "2026-12-07 7:17 PM CT (28 minutes ago, Built In)",
+        "Short summary": "Point C is seeking a detail-oriented and strategic Product Owner to support the delivery of innovative solutions within the healthcare cost containment space. This role will drive product vision, backlog management, and execution in a fast paced Agile environment. 3-7+ years of experience as a Product Owner, Business Analyst, or Product Manager in an Agile environmen; Focus: Scrum, Agile, backlog, user stories,... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/product-owner/12947837",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "UFG Insurance",
+        "Title": "Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "$103,000 - $136,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "UFG is currently hiring for a Product Owner who is responsible for shaping and delivering the roadmap for infrastructure, security, and client services products at UFG. The Product Owner collaborates with technology teams to refine technical roadmaps, while engaging with stakeholders and end users to ensure that product capabilities deliver measurable business value. Focus: Scrum, CSPO, Agile, backlog, user... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/product-owner/12931251",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Spruce Technology Inc.",
+        "Title": "Product Owner / Product Manager with Data Platforms",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 9:30 AM CT (Dice datePosted)",
+        "Short summary": "Minimum 4+ years of experience performing both Product Owner and Project Manager responsibilities. Demonstrated experience managing enterprise data-platform projects or initiatives. 4+ years of experience performing both Product Owner and Project Manager responsibilities; Focus: SAFe, Scrum, CSPO, Agile, backlog, user stories. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/6ccc1fde-3109-4002-befa-548d4633dd64",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Donato Technologies Inc",
+        "Title": "Product Owner Data Platforms",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 2:57 PM CT (Dice datePosted)",
+        "Short summary": "Minimum 4+ years of experience performing Product Owner responsibilities, preferably in enterprise data-platform projects or initiatives. Proven experience owning product roadmaps, backlogs, features, epics, user stories, and prioritization. 4+ years of experience performing Product Owner responsibilities, preferably in enterprise data-platfo; Focus: Scrum, Agile, backlog, user stories, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/7c210e35-595a-4cae-9b26-7f22e316ffd8",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "SGIC Cloud Technologies Inc.",
+        "Title": "Product Owner, Sales & Dispatch (Contract/Consultant) ******",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 10:52 AM CT (Dice datePosted)",
+        "Short summary": "POSITION Product Owner, Sales & Dispatch (Contract/Consultant) LOCATION Remote DURATION 15 months, with possible extension PAY RATE $70/hr on W2 REQUIRED SKILLS • Product Owner experience in Agile/Scrum environments • SAP S/4HANA transforma. Focus: Scrum, Agile, backlog. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/95ebeb6d-3758-4480-ab56-182e1f97730f",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "AspireIT Solutions",
+        "Title": "Salesforce Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "$65 - $70 /hr",
+        "Posted date": "2026-12-07 8:10 AM CT (Dice datePosted)",
+        "Short summary": "Position: Salesforce Product Owner Location: 100% Remote Duration: 12+ Months Role Overview: Seeking an experienced Salesforce Product Owner to drive platform strategy, roadmap, and delivery for a leading Medical Device client. Strong Agile/Scrum, backlog management, and user story development skills. Focus: Scrum, Agile, backlog, user stories, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/63346e21-7184-4e96-b950-f10be0f6a2b6",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Enterprise Solution Partners LLC",
+        "Title": "Technical Product Owner / Lead Technical Business Analyst",
+        "Role Category": "Product Owner",
+        "Salary": "$65 - $70 /hr",
+        "Posted date": "2026-12-07 10:31 AM CT (Dice datePosted)",
+        "Short summary": "Technical Product Owner / Lead Technical Business Analyst Seeking an experienced Technical Product Owner / Technical Business Analyst to translate business requirements into clear technical features, user stories, and acceptance criteria. Manage and refine product backlogs and support sprint planning. Focus: SAFe, Scrum, CSPO, CSM, Agile, backlog. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/8c324967-e9ba-4b85-a1e2-912b2335c652",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Brooklyn, OH",
+        "Company": "KeyBank",
+        "Title": "Digital Product Owner, Online Banking",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-06 8:25 PM CT (1 day ago)",
+        "Short summary": "Hours: 8am-5pm EST or CST Job Summary The Digital Product Owner, Online Banking role is focused on building optimal customer experiences by leveraging data and tying it back to a bigger strategic vision, enhancing processes, and improving the client experience. The Digital Product Owner, Online Banking is responsible for contributing to and executing against the strategic plan for enhancing the capabilities of...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497577936/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Charlotte, NC",
+        "Company": "Innova Solutions, Inc",
+        "Title": "Product Owner – Adobe Experience Manager (AEM)",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 4:48 PM CT (Dice datePosted)",
+        "Short summary": "Experience in Agile product delivery, backlog management, testing coordination, and quality assurance practices is essential. As a Product Owner – Adobe Experience Manager (AEM), you will: Day to Day Responsibilities: Own and manage the product backlog, ensuring priorities align with business objectives, customer needs, and strategic product goals. Focus: Scrum, Agile, backlog, user stories, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/e0653057-4c2e-4ba9-926a-875f901495dc",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Charlotte, North Carolina",
+        "Company": "Wells Fargo",
+        "Title": "Business Execution Sr. Manager (L3 Product Owner - Cash & Print/Mail)",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "The PM defines the product vision, strategy, and roadmap in alignment with organizational goals while managing risk and ensuring regulatory and policy compliance. This role for Consumer Banking and Lending Operations merges data management and experience design to deliver strategic business value. Focus: Scrum, Agile, stakeholder management. Source: Built In.",
+        "Sponsorship note": "Mentions sponsorship/visa: pproved location. Ability to travel up to 15% based on business need. Visa sponsorship and relocation assistance are not included in this sample and require",
+        "Direct link": "https://builtin.com/job/business-execution-sr-manager-l3-product-owner-cash-print-mail/12932345",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Chicago, IL",
+        "Company": "Optomi",
+        "Title": "Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "$60.00/hr - $65.00/hr",
+        "Posted date": "2026-12-07 12:32 PM CT (8 hours ago)",
+        "Short summary": "Product Owner Hybrid - Chicago, IL Optomi, in partnership with an industry leading B2C retail grocer, is seeking an e-commerce Product Owner to assist in recommending the best products and launch strategies to increase company profitability. Responsibilities: Support the creation of and updates to the product vision and roadmap. Focus: Scrum, backlog, user stories, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4498496900/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
         "Work Type": "Hybrid",
         "Location": "Chicago, IL",
         "Company": "Aon",
@@ -326,20 +427,165 @@
       }
     },
     {
-      "tab": "Other Agile Roles",
+      "tab": "Product Owner",
       "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Beaverton, OR",
-        "Company": "Analog Devices",
-        "Title": "Tool Install Project Manager",
-        "Role Category": "Project Manager",
-        "Salary": "$95,600 to $131,450",
-        "Posted date": "2026-12-05 4:26 PM CT (1 day ago)",
-        "Short summary": "You will partner cross-functionally with engineering, manufacturing, facilities, and external contractors to safely deliver world-class manufacturing capability—ensuring excellence in safety, quality, cost, schedule, and operational readiness. Actual wage offered may vary depending on work location, experience, education, training, external market data, internal pay equity, or other bona fide factors. 8+ years of...",
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Chicago, Illinois",
+        "Company": "JPMorganChase",
+        "Title": "AWM: Mortgage Product Owner- VP",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "The mortgage product team aims to drive mortgage and HELOC growth by innovating, modernizing, and creating efficiencies using AI, automation, and traditional development solutions to scale the origination experience while preserving personalized advice. You execute outcome-focused delivery for defined features by turning data and stakeholder input into prioritized backlogs and clear acceptance criteria,... Source: Built In.",
         "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4473167429/",
-        "First seen": "2026-12-06 4:41 PM CT"
+        "Direct link": "https://builtin.com/job/awm-mortgage-product-owner-vp/12941105",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Denver, CO",
+        "Company": "Alterra Mountain Company",
+        "Title": "Product Owner, Payments Technology",
+        "Role Category": "Product Owner",
+        "Salary": "$120,000 - $156,000 per year",
+        "Posted date": "2026-12-06 8:30 PM CT (1 day ago)",
+        "Short summary": "Essential Duties Vendor & Platform Management Own day-to-day relationships with payments technology vendors, including Shift4 (credit card processing) and Givex (gift card and stored value), serving as Alterra's primary point of contact. Establish and run a regular vendor governance cadence (e.g., quarterly business reviews), monitoring SLA attainment, service quality, issue resolution, and product roadmap...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4488275198/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Indianapolis, IN",
+        "Company": "Elevance Health",
+        "Title": "Agile Product Owner, Sr",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 5:22 PM CT (3 hours ago)",
+        "Short summary": "The Agile Product Owner, Sr is responsible for acting as a member of the Agile leadership team and is the functional and/or client (or business) representative for a project or set of projects within a market-focus to ensure stakeholder satisfaction and business value delivered. Collaborate with team(s) to discover and deliver the best solution to the market problem(s) presented by the Product Manager (business)....",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4498659455/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "New York, NY",
+        "Company": "Empower Professionals",
+        "Title": "F2F interview -Product Owner with wealth Management -NY-Hybrid",
+        "Role Category": "Product Owner",
+        "Salary": "$60 - $62 /hr",
+        "Posted date": "2026-12-07 5:55 PM CT (Dice datePosted)",
+        "Short summary": "Role: Technical Program Coordinator/ Data Product Owner Locations: New York, NY (Hybrid Onsite) Duration: 12+ Months Contract F2F Interview MUST Note: Candidate needs to be in the office 3-4 Days every week. 5 years of experience as Data Product Owner/ Program Lead Strong proficiency in SQL Analytics tools P; Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/def4b7ba-a3c7-4979-b407-8b16fdf8f34e",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "New York, NY",
+        "Company": "Russell, Tobin & Associates",
+        "Title": "Junior Product Owner / Product Analyst",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 2:00 PM CT (Dice datePosted)",
+        "Short summary": "Title: Junior Product Owner / Product Analyst – GenAI Platform Location: New York, NY. Support the Product Owner Team with backlog management, prioritisation and roadmap planning. 4-5 years of experience in Product Management, Product Analysis, Business Analysis, Technology or a rel; Focus: backlog, user stories, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/77ed9086-ded3-4d58-bfad-d714993758da",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Novi, MI",
+        "Company": "Rolls-Royce",
+        "Title": "Product Owner Windchill",
+        "Role Category": "Product Owner",
+        "Salary": "$103,576 - $168,311",
+        "Posted date": "2026-12-07 5:25 PM CT (3 hours ago)",
+        "Short summary": "Job Description Job Title: Product Owner Windchill Working Pattern: Full Time Working location: Novi / Aiken / Mankato Relocation assistance will be provided if applicable. By joining Rolls-Royce, you’ll have the opportunity to create world-class power and propulsion solutions, pushing your problem-solving and ingenuity, to deliver real impact that puts safety first. Focus: SAFe, Scrum, CSPO, Agile, backlog, user...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4498645791/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Novi, MI",
+        "Company": "Rolls-Royce Power Systems",
+        "Title": "Product Owner Windchill",
+        "Role Category": "Product Owner",
+        "Salary": "$103,576 - $168,311",
+        "Posted date": "2026-12-07 12:25 PM CT (8 hours ago)",
+        "Short summary": "Job Description Job Title: Product Owner Windchill Working Pattern: Full Time Working location: Novi / Aiken / Mankato Relocation assistance will be provided if applicable. By joining Rolls-Royce, you’ll have the opportunity to create world-class power and propulsion solutions, pushing your problem-solving and ingenuity, to deliver real impact that puts safety first. Focus: SAFe, Scrum, CSPO, Agile, backlog, user...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4499407665/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Rutherford, NJ",
+        "Company": "Fusion Global Solutions",
+        "Title": "Business Analyst / Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "$60 - $69 /hr",
+        "Posted date": "2026-12-07 1:38 PM CT (Dice datePosted)",
+        "Short summary": "Job Description: We are seeking a Business Analyst / Product Owner to join our dynamic team. Responsibilities: Define product vision, strategy, and roadmap aligned to Risk & Compliance objectives. Focus: Agile, backlog, user stories, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/cde9930b-8c11-4798-8dd6-29846e9d09c1",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "United States (Remote)",
+        "Company": "SR Talent Solution Inc",
+        "Title": "Remote Product Owner-W2-IS-OIL-SAP",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 10:25 AM CT (Dice datePosted)",
+        "Short summary": "Title: Remote Product Owner-W2-IS-OIL+SAP Location: 701 Waterford Way, Suite 490, Miami, FL, 33126 Duration: 6 months/contract Someone who understands the commercial business & fuel sales, is-oil that is the best. If they have worked in fuel companies, optimizing the process and can explain how was it automated, how did it translate to revenue, project walkthroughs from candidates regardless of background, they... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/96264b70-ac86-440f-8e44-5d8ee32817c3",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
       }
     },
     {
@@ -382,23 +628,6 @@
         "Priority": "Portland OR",
         "Work Type": "Remote",
         "Location": "Portland, OR",
-        "Company": "Actalent",
-        "Title": "Construction Project Manager",
-        "Role Category": "Project Manager",
-        "Salary": "$100,000.00/yr - $130,000.00/yr",
-        "Posted date": "2026-12-05 4:26 PM CT (1 day ago)",
-        "Short summary": "Job Title: Construction Project Manager Job Description The Construction Project Manager leads commercial concrete construction projects from preconstruction through closeout. This role develops comprehensive project plans, manages budgets, maintains detailed schedules, and serves as the primary point of contact between clients, design teams, subcontractors, and field personnel. Focus: stakeholder management.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4497709486/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Portland, OR",
         "Company": "Turner & Townsend",
         "Title": "Construction Project Manager- K-12 Projects (Anticipated Opening)",
         "Role Category": "Project Manager",
@@ -424,23 +653,6 @@
         "Short summary": "Environmental Permitting Project Manager/Client Team Leader Water And Environment Jobs With David Evans And Associates At David Evans and Associates, Inc., our Water and Environment team excels in managing complex whole-system resources. You will play a pivotal role in ensuring projects meet environmental compliance requirements while supporting sustainable infrastructure and resource conservation.",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4457074699/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Portland, OR",
-        "Company": "David Evans and Associates, Inc.",
-        "Title": "Project Manager - Portland",
-        "Role Category": "Project Manager",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:25 PM CT (1 day ago)",
-        "Short summary": "Project Manager Transportation Jobs With David Evans And Associates At David Evans and Associates, Inc. Through cutting-edge engineering practices, we deliver unique solutions designed to provide an exceptional client experience. Focus: SAFe, stakeholder management.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4482805979/",
         "First seen": "2026-12-06 4:41 PM CT"
       }
     },
@@ -510,40 +722,6 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4437320111/",
         "First seen": "2026-12-06 9:25 AM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Vancouver, WA",
-        "Company": "3 Kings Environmental, Inc.",
-        "Title": "Asbestos Abatement Project Manager/Estimator",
-        "Role Category": "Project Manager",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:25 PM CT (1 day ago)",
-        "Short summary": "is seeking a highly motivated, detail-oriented Asbestos Abatement Project Manager / Estimator to join our team. The ideal candidate has a comprehensive understanding of the asbestos abatement industry, possesses strong estimating and project management skills, and has the ability to independently manage multiple projects from initial bid preparation through final project closeout. Focus: SAFe.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4497590411/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Other Agile Roles",
-      "fields": {
-        "Priority": "Portland OR",
-        "Work Type": "Remote",
-        "Location": "Vancouver, WA",
-        "Company": "DOWL",
-        "Title": "Senior Transportation & Structures Project Manager",
-        "Role Category": "Project Manager",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:26 PM CT (1 day ago)",
-        "Short summary": "Job Summary DOWL is seeking a technically proficient and business-savvy Senior Project Manager (Sr PM) to lead and deliver complex, multidisciplinary transportation projects within our Transportation & Structures practice. As a Sr PM, you’ll manage project execution, lead business development efforts, mentor junior staff, and build strong client relationships, all while maintaining a seller-doer mindset that...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4408693752/",
-        "First seen": "2026-12-06 4:41 PM CT"
       }
     },
     {
@@ -703,6 +881,150 @@
       "tab": "Other Agile Roles",
       "fields": {
         "Priority": "Texas",
+        "Work Type": "Remote",
+        "Location": "Austin, Texas Metropolitan Area",
+        "Company": "BrightLeaf Group Inc",
+        "Title": "Senior Technical Project Manager (Full-time or Part-time)",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-06 7:08 PM CT (1 day ago)",
+        "Short summary": "BrightLeaf Group is looking for a self-motivated, detail-oriented Senior Technical Project Manager who can lead complex web development, technical infrastructure, and maintenance/support projects for state and local government clients — with calm, clarity, and discipline. ABOUT THE ROLE The Senior Technical Project Manager is a key technical delivery leader within BrightLeaf's web application practice. 34+ years...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497798632/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Remote",
+        "Location": "Austin, TX",
+        "Company": "Natera",
+        "Title": "Product Manager, Organ Health",
+        "Role Category": "Product Manager",
+        "Salary": "$114,200—$150,800 USD",
+        "Posted date": "2026-12-07 5:34 PM CT (2 hours ago)",
+        "Short summary": "The PM will build deep knowledge of both products, their customers, and the operations that deliver them, and will gain exposure to how the products are supported and improved over time through day-to-day support, operational monitoring, and cross-functional collaboration. The role emphasizes strong organization, attention to detail, and follow-through, and will require an effective communicator who can work...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496822263/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Remote",
+        "Location": "Austin, TX",
+        "Company": "Affirm",
+        "Title": "Staff Product Manager, Credit & Pricing",
+        "Role Category": "Product Manager",
+        "Salary": "$230,000 - $290,000",
+        "Posted date": "2026-12-06 8:02 PM CT (1 day ago)",
+        "Short summary": "The team works closely with design, engineering, and analytics to build scalable financial products that empower people to manage their money with confidence. Our role is to lead with clarity, support cross-functional execution, and champion the user in every decision. Focus: stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4472800689/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Remote",
+        "Location": "Dallas, TX",
+        "Company": "Talently",
+        "Title": "Staff Technical Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "$175,000.00/yr - $200,000.00/yr",
+        "Posted date": "2026-12-06 6:59 PM CT (1 day ago)",
+        "Short summary": "As the first dedicated Technical Program Manager, you will establish strong program management practices while leading high-impact platform transformations, complex product launches, technical integrations, and AI-driven initiatives. This influential remote opportunity is ideal for a technically fluent program leader who thrives on creating structure, aligning teams, anticipating risks, and delivering meaningful...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4499208346/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Remote",
+        "Location": "Dallas, TX",
+        "Company": "Crosswalk Health",
+        "Title": "Technical Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 4:59 PM CT (2 hours ago)",
+        "Short summary": "We partner with first responder agencies, community providers, and payors to route patients in crisis to the right care, in the right setting, at the right time. We're seeking our first Technical Program Manager to turn roadmap into sprint. 2-5 years of experience as a TPM or in a closely related role; Focus: backlog, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4499437896/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Remote",
+        "Location": "Houston, TX",
+        "Company": "Nscale",
+        "Title": "Principal Technical Program Manager (TPM) - AI Infrastructure Operations",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-06 6:58 PM CT (1 day ago)",
+        "Short summary": "Role Overview As a Technical Program Manager (TPM) for AI Infrastructure Operations, you will be the operational backbone of our high-scale, high-performance AI and High-Performance Computing (HPC) environment. You will be responsible for driving complex, cross-functional programs that ensure the stability, availability, and growth of our cutting-edge GPU fleet and Infiniband network fabrics. 5+ years of...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4456752952/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Remote",
+        "Location": "Houston, TX",
+        "Company": "Tekmetric",
+        "Title": "Senior Product Manager - Marketplace",
+        "Role Category": "Product Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 12:41 AM CT (19 hours ago)",
+        "Short summary": "Built by a shop owner and shaped by the needs of the industry, Tekmetric brings together innovation, real-world experience, and a thriving community to help shops thrive - not just survive. We’re empowering repair shops to rise above the daily grind, create meaningful connections with their customers, and lead the industry forward - one interaction at a time. 2+ years of experience working with and delivering GAI...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4495102872/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Remote",
+        "Location": "Texas",
+        "Company": "CGS Business Solutions",
+        "Title": "Senior Product Manager (Mortgage Technology / Strategy) – 100 REMOTE",
+        "Role Category": "Product Manager",
+        "Salary": "$140,000.00/yr - $150,000.00/yr",
+        "Posted date": "2026-12-07 1:34 PM CT (6 hours ago)",
+        "Short summary": "Whether you're exploring project-based consulting roles or seeking a long-term position, we connect you with opportunities that align with your expertise, your goals, and your growth trajectory. This Senior Product Manager will be responsible for translating business capabilities and strategic objectives into scalable technology products that align with the organization's enterprise architecture and long-term...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4498631486/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
         "Work Type": "Hybrid",
         "Location": "Austin, TX",
         "Company": "Care IT Services Inc",
@@ -736,6 +1058,150 @@
     {
       "tab": "Other Agile Roles",
       "fields": {
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "Austin, TX",
+        "Company": "Sage",
+        "Title": "ISV Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 1:06 PM CT (6 hours ago)",
+        "Short summary": "Requirements: 5+ years of experience leading large, complex projects with multiple stakeholders; delivering projects within deadlines, effectively managing stakeholders and team members expectations. A deep understanding of project management methodologies and experience with the usage of program management tools. 5+ years of experience leading large, complex projects with multiple stakeholders; delivering...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4499291774/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "Austin, TX",
+        "Company": "CrowdStrike",
+        "Title": "Principal Product Manager - Data Security (Hybrid)",
+        "Role Category": "Product Manager",
+        "Salary": "$160,000 - $260,000",
+        "Posted date": "2026-12-07 4:41 AM CT (15 hours ago)",
+        "Short summary": "About The Role: We're looking for a seasoned Principal Product Manager to join our team, with experience in developing large-scale, complex distributed systems and a proven track record of delivering customer-centric solutions. What You'll Do: Customer Focus: Deeply understand customer needs and pain points to deliver products that provide exceptional value. 10 years of experience leading complex products within...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4454608359/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "Austin, TX",
+        "Company": "Natera",
+        "Title": "Senior Technical Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "$132,000—$165,000 USD",
+        "Posted date": "2026-12-07 4:55 PM CT (3 hours ago)",
+        "Short summary": "Our aim is to make personalized genetic testing and diagnostics part of the standard of care to protect health and enable earlier and more targeted interventions that lead to longer, healthier lives. 5+ years of experience with LIMS, ELN, or scientific informatics platforms, including 3+ years in a re; Focus: backlog, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496814499/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "Austin, TX",
+        "Company": "CrowdStrike",
+        "Title": "Sr. Product Manager - Cloud Security (Hybrid)",
+        "Role Category": "Product Manager",
+        "Salary": "$140,000 - $220,000",
+        "Posted date": "2026-12-06 7:40 PM CT (1 day ago)",
+        "Short summary": "In this role, you will apply your deep knowledge of cloud security, especially securing AI in the cloud, to help shape the evolution of CrowdStrike's Cloud Security offerings. You will work closely with engineering, research, product marketing, sales, support, and fellow product managers to deliver world class products. Focus: SAFe, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4489356151/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "Houston, TX",
+        "Company": "Charles River Associates",
+        "Title": "Product Manager/Agile Master, AI and Digital Products",
+        "Role Category": "Product Manager",
+        "Salary": "$150,000 - $170,000",
+        "Posted date": "2026-12-07 3:12 AM CT (16 hours ago)",
+        "Short summary": "Since 1965, clients have engaged CRA for its combination of industry experience and rigorous, fact-based analysis that provide clients with clear, implementable solutions to complex business concerns. This is not a pure project management role and not a pure technical product role. 5-8+ years of experience in product management, agile delivery, scrum leadership, business analysis, dig; Focus: SAFe, Scrum, Agile,...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4428402289/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "Houston, TX",
+        "Company": "GFT",
+        "Title": "Program Manager - Water & Wastewater Infrastructure",
+        "Role Category": "Program Manager",
+        "Salary": "$180,000 - $280,000",
+        "Posted date": "2026-12-06 7:01 PM CT (1 day ago)",
+        "Short summary": "What You Will Do GFT is seeking a Program Manager - Water & Wastewater Infrastructure to join our Water Team! What You’ll Be Challenged To Do We are seeking an experienced Program Manager to lead the delivery of complex water and wastewater capital programs for municipal and utility clients. 15+ years of experience in water/wastewater engineering and program or project management including 5 y; Focus: stakeholder...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4475001984/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "Irving, TX",
+        "Company": "U.S. Bank",
+        "Title": "Technical Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 4:34 PM CT (3 hours ago)",
+        "Short summary": "This role suits someone who can manage a broad portfolio at once, set priorities clearly and maintain strong control over governance requirements without slowing down delivery. Build and maintain a portfolio roadmap that covers upgrades, enhancements, consolidation opportunities and end-of-life plans. Focus: SAFe, CSPO, Agile, backlog, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4499439370/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "The Woodlands, TX",
+        "Company": "Chart Industries, Inc.",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-06 7:53 PM CT (1 day ago)",
+        "Short summary": "Chart Industries is looking for a Project Manager for our office in T he Woodlands, TX. The Project Manager will be responsible for all stages of the job from initiation of the contract to job close.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4453888315/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
         "Priority": "Georgia",
         "Work Type": "Remote",
         "Location": "Atlanta, GA",
@@ -748,6 +1214,60 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4456004389/",
         "First seen": "2026-12-07 4:40 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Georgia",
+        "Work Type": "Remote",
+        "Location": "Atlanta, GA",
+        "Company": "Confidential",
+        "Title": "Senior Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 9:10 AM CT (10 hours ago)",
+        "Short summary": "Role summary We are hiring a Senior Product Manager to own the mobile product and the conversational AI agent that powers provider discovery, appointment booking, and care coordination. You will define the roadmap, lead cross‑functional delivery, and own integrations with provider directories, scheduling systems, and EHRs to deliver safe, reliable, and delightful experiences. Focus: SAFe.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496473279/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Georgia",
+        "Work Type": "Remote",
+        "Location": "Atlanta, GA",
+        "Company": "AKQA",
+        "Title": "Senior Product Manager - Freelance",
+        "Role Category": "Product Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 5:12 PM CT (2 hours ago)",
+        "Short summary": "With a core focus on digital products and services, they are visionaries and makers, combining strategy, creative, and technology to deliver best-in-class customer experiences for our clients. In this role you will pick up established product workstreams, providing cross-functional leadership across strategy, creative, and technology to keep high-visibility digital products moving and meeting the needs of both...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4499444457/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Georgia",
+        "Work Type": "Remote",
+        "Location": "Georgia",
+        "Company": "MiniMed",
+        "Title": "Senior Technical Sourcing Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "$138,000 - $234,000 USD",
+        "Posted date": "2026-12-07 6:44 PM CT (1 hour ago)",
+        "Short summary": "You'll lead with purpose, breaking down barriers to innovation for a more connected, compassionate world. About The Role The New Product Introduction (NPI) Senior Strategic Sourcing Program Manager is the primary supplier-management for the NPI teams. Focus: stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4495750395/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
       }
     },
     {
@@ -770,18 +1290,91 @@
     {
       "tab": "Other Agile Roles",
       "fields": {
+        "Priority": "Georgia",
+        "Work Type": "Hybrid",
+        "Location": "Alpharetta, GA",
+        "Company": "High Bridge Consulting",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$70 - $80 /hr",
+        "Posted date": "2026-12-07 1:41 PM CT (Dice datePosted)",
+        "Short summary": "They are now looking to add to their team and are looking to hire a \"Project Manager. This role will be based out of Alpharetta, GA, or Columbus, GA(4 days per week onsite) Top 3 Required Skills & Qualifications Project Management: Experience managing complex, enterprise-level projects within large, diverse organizations. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/63f10323-5a0c-4112-afaa-bc85c3062139",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Georgia",
+        "Work Type": "Hybrid",
+        "Location": "Atlanta, GA",
+        "Company": "Emory University",
+        "Title": "Project Manager II (Cybersecurity) - Information Technology",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 10:54 AM CT (9 hours ago)",
+        "Short summary": "Provides strategic input for project plan development, budget, and scope. Manages the Project Management Life Cycle from beginning to end and establishes cohesion for achieving multi-disciplinary stakeholder and project team buy-in. Focus: stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496160662/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
         "Priority": "Other",
         "Work Type": "Remote",
-        "Location": "Marlborough, MA",
-        "Company": "Hologic, Inc.",
-        "Title": "IT Scrum Master",
-        "Role Category": "Scrum Master",
-        "Salary": "$94,300 - $147,400",
-        "Posted date": "2026-12-05 4:38 PM CT (1 day ago)",
-        "Short summary": "Position Summary The IT Agile Scrum Master plays a critical role in enabling high-performing teams by guiding the effective use of Scrum and scaled Agile practices. The IT Agile Scrum Master is responsible for leading Scrum events such as daily stand-ups, sprint planning, sprint reviews, backlog refinement, and retrospectives. 5+ years of experience serving as a Scrum Master, Agile Coach, Agile Practitioner, IT...",
+        "Location": "Cupertino, CA",
+        "Company": "RELQ TECHNOLOGIES LLC",
+        "Title": "IT Agile Project Manager - USA",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-06 9:59 AM CT (Dice datePosted)",
+        "Short summary": "Job Title: IT Agile Project Manager Location: Remote Duration: 6+ Months (Contract) Coordination for Release Needed Client Domain: Product-based company specializing in SaaS-based Human Resource Management System (HRMS) applications for public sector organizations. Job Summary: We are seeking a highly experienced IT Agile Project Manager with a strong background in software development lifecycle management and... Source: Dice.",
         "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4497593565/",
-        "First seen": "2026-12-06 4:41 PM CT"
+        "Direct link": "https://www.dice.com/job-detail/395cf7cd-ac8f-4560-bff4-00fccb2cbbdd",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Long Island City, NY",
+        "Company": "Kforce Technology Staffing",
+        "Title": "Technical Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "$65 - $75 /hr",
+        "Posted date": "2026-12-07 11:33 AM CT (Dice datePosted)",
+        "Short summary": "Employee pay is based on factors like relevant education, qualifications, certifications, experience, skills, seniority, location, performance, union contract and business needs. Hourly employees on a Service Contract Act project are eligible for paid sick leave. Focus: user stories, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/95f4fa94-f39a-4ff4-9dd6-4e17d8d00df8",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Madison, WI",
+        "Company": "INFT Solutions inc",
+        "Title": "Sr Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 8:18 AM CT (Dice datePosted)",
+        "Short summary": "The State Implementation Manager (Implementation Manager) provides oversight of implementation activities leading up to and during pilot and system rollout and coordinates information between project groups and stakeholders. This manager works closely with the Organizational Change Management Team and other project leadership to make sure DCF is ready for implementation. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/e751c82a-2461-497c-b800-d510efde27e8",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
       }
     },
     {
@@ -823,16 +1416,1799 @@
       "fields": {
         "Priority": "Other",
         "Work Type": "Remote",
+        "Location": "Remote, MN",
+        "Company": "York Solutions, LLC",
+        "Title": "Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "$70 - $80 /hr",
+        "Posted date": "2026-12-07 9:42 AM CT (Dice datePosted)",
+        "Short summary": "The Senior Scrum Master has an expert-level understanding of the Scrum framework, Scrum values, Agile principles, and the values outlined in the Agile Manifesto. This person is sought out to coach other teams on the subtleties of Scrum. Focus: Scrum, Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/16c1c7f5-16cc-4629-ad3c-79aa11b9b9c0",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "Saint Louis, MO",
+        "Company": "Randstad Digital",
+        "Title": "Project Manager- Healthcare Applications",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 4:06 PM CT (Dice datePosted)",
+        "Short summary": "job summary: We have a 6 month contract opportunity for a Project Manager - Construction (Applications & New Build Projects). Summary The Construction Project Manager supports new construction and expansion initiatives by managing the application and technology components required for new hospitals, clinics, medical office buildings, and unit expansions. 3 years of experience in healthcare; Focus: stakeholder... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/c8cf8f56-88e0-4366-a3d8-4436943879a2",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
         "Location": "San Francisco, CA",
-        "Company": "Stefanini Group",
+        "Company": "Kforce Technology Staffing",
+        "Title": "AEO/SEO - Content Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$85 - $100 /hr",
+        "Posted date": "2026-12-07 2:34 PM CT (Dice datePosted)",
+        "Short summary": "RESPONSIBILITIES: Kforce has a client that is seeking an AEO/SEO - Content Project Manager in San Francisco, CA. Team Overview: We are seeking a highly experienced Senior AEO/SEO Content Project Manager with 10+ years of experience leading SEO-driven content initiatives, digital marketing programs, and cross-functional content teams. 10+ years of experience leading SEO-driven content initiatives, digital... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/2afcacca-1282-46dd-af0b-cbec340bd752",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "San Francisco, CA",
+        "Company": "Randstad Digital",
+        "Title": "Senior IT Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 1:05 PM CT (Dice datePosted)",
+        "Short summary": "job summary: Enterprise Healthcare client has an immediate opening for a highly motivated Senior IT Project Manager to join their dynamic and growing team. Prepares information technology project status reports by collecting, analyzing and summarizing information and trends. Focus: Scrum, Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/dd66c616-0af5-42be-b580-bb41b1ec8d90",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Cynet Systems",
+        "Title": "Corporate Responsibility Project Manager - Remote / Telecommute",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 12:09 PM CT (Dice datePosted)",
+        "Short summary": "Manager and other project leads to effectively execute project management, including project plans, schedules, milestones, dependencies, risks, action items, and status reporting. For smaller initiatives, the candidate may also provide hands-on coordination of data collection, documentation, and stakeholder follow-up. Focus: Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/b7fd3c36-bf2a-4ab2-9490-bfdc7c4f776e",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "EverCommerce",
+        "Title": "EverCommerce - Senior Project Manager (Remote, US)",
+        "Role Category": "Project Manager",
+        "Salary": "$100,000 - $115,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "With its EverPro, EverHealth, and EverWell brands specializing in Home, Health, and Wellness service industries, EverCommerce provides end-to-end business management software, embedded payment acceptance, marketing technology, and customer experience applications. You can learn more about our Company, Culture and Values here: https://www.evercommerce.com/about-us/careers/ The Senior Project Manager is an... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/evercommerce-senior-project-manager-remote-us/12938557",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Radiantze",
+        "Title": "Finance Project Manager | PMO - 1099",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 8:01 AM CT (Dice datePosted)",
+        "Short summary": "· Manage governance routines, including steering committees, status reporting, and executive updates. · Experience supporting Finance outsourcing, shared services, or BPO transitions preferred. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/820f9b1a-a19c-4f83-9130-b1b7a08fdc7f",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Vaisesika Systems Consulting LLC",
+        "Title": "IT Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 7:28 AM CT (Dice datePosted)",
+        "Short summary": "Key Responsibilities Manage multiple IT projects and workstreams simultaneously. Manage project timelines, dependencies, risks, and escalations. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/fc4c1152-d1f0-4f55-af99-ccf1ad3735fc",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "DKMRBH Inc.",
+        "Title": "Principal Product Manager (API Marketplace)",
+        "Role Category": "Product Manager",
+        "Salary": "$250,000 - $275,000 /yr",
+        "Posted date": "2026-12-07 10:05 AM CT (Dice datePosted)",
+        "Short summary": "This is a true 0-to-1 product leadership opportunity requiring hands-on experience with B2B/B2B2C marketplaces, API product management, enterprise commercialization, pricing strategy, marketplace economics, and P&L ownership. Key Responsibilities Define and own the API Marketplace product strategy, roadmap, commercial model, and P&L. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/9451e535-7142-49c0-ae49-d0bf173aa9d4",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Datamatics Global Services, Inc.",
+        "Title": "Product Manager – Healthcare Supply Chain",
+        "Role Category": "Product Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 6:04 AM CT (Dice datePosted)",
+        "Short summary": "We have an opportunity for a Product Manager to lead the product lifecycle, operational transition, and field rollout of Inventory Hub. In this role, you will take ownership of the Inventory Hub platform as it transitions from a pilot into enterprise scale across our clinics. Focus: Agile, backlog, user stories, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/b8d243f1-abd7-467b-85bd-b56c052892fe",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Sourcegraph",
+        "Title": "Product Manager [IC5]",
+        "Role Category": "Product Manager",
+        "Salary": "$216,000 - $270,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Preferred locations: North America Europe Why this job is exciting We are looking for a deeply technical and pragmatic staff-level Product Manager to help shape and deliver products for developers and the AI agents working alongside them. You will spend significant time working directly with customers, engineering leaders, and developers to understand their needs and translate them into clear product decisions.... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/product-manager-ic5/12942167",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "GDH",
+        "Title": "Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 9:13 AM CT (Dice datePosted)",
+        "Short summary": "Role Summary The Program Manager will lead complex, client-facing infrastructure programs involving data centers, AI/GPU environments, structured cabling, network deployments, and large-scale technology refresh initiatives. Success requires strong infrastructure delivery expertise, program leadership, stakeholder management, and direct ownership of program outcomes. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/ce2b7886-3803-42c8-b559-6d7ddeabf76a",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "RapidIT, Inc",
+        "Title": "Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 4:11 PM CT (Dice datePosted)",
+        "Short summary": "Program Manager Remote Job Responsibility • Lead end-to-end project management for IT business application development, ensuring alignment with organizational goals and strategic objectives. • Oversee project execution, including planning, resource allocation, risk management, and timely delivery within budget constraints. Focus: SAFe, Scrum, Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/1f1f4805-5c1a-44f2-85e9-49e369f84bbc",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "CGT Staffing",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 11:30 AM CT (Dice datePosted)",
+        "Short summary": "Project Manager I | 100% Remote Job Description: We’re seeking a client-facing Project Manager to lead multiple projects from kickoff through delivery. You’ll define scope, manage budgets and schedules, coordinate resources, and serve as the customer’s primary point of contact. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/27dd5551-9a1d-401e-b77b-8e8ad8e4db9c",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "MphasiS Corporation USA",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 2:40 PM CT (Dice datePosted)",
+        "Short summary": "Skills and Qualifications · 5+ years coordinating executive, customer advisory, or similarly complex programs involving internal and external stakeholders · Experience maintaining integrated program plans, milestones, dependencies, risks, d. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/1ed73a1f-ce08-4449-aeea-ddeb61ce2aab",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Peraton",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$135,000 - $216,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "As the world’s leading mission capability integrator and transformative enterprise IT provider, we deliver trusted, highly differentiated solutions and technologies to protect our nation and allies. The company serves as a valued partner to essential government agencies and supports every branch of the U.S. Focus: SAFe, stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/project-manager/12939381",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "SolveIT Services Inc",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 9:21 AM CT (Dice datePosted)",
+        "Short summary": "Project Manager ( JD has changed pl read carefully ) East Coast based client Remote- need to work EST time Any visa Rate $58/hr 10 months Hands on Strong experience in Project Management end-to-end execution of the modernization project across Tektronix. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/81516f9f-1b00-4a75-b3a9-8f3027f0355f",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Spar Information Systems",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-06 11:16 PM CT (Dice datePosted)",
+        "Short summary": "Role: Project Manager Location: Remote (Need to work in EST hours) Duration: 10 Months Job description: Hands on Strong experience in Project Management end-to-end execution of the modernization project across Tektronix. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/4867d4b6-2c12-4bf1-8569-e1c7d41ef39c",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Tekcel8",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 8:27 AM CT (Dice datePosted)",
+        "Short summary": "Project Manager – Healthcare Remote Experience: 3–7 Years | Domain: Healthcare / US Healthcare Job Description We are looking for an experienced Project Manager to lead healthcare IT projects, coordinate cross-functional teams, and ensure successful project delivery. Required Skills & Responsibilities Manage end-to-end healthcare IT projects. Focus: Scrum, Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/be14272e-80ac-4b50-8bbf-3c4689639359",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Purview Services",
+        "Title": "Project Manager Patient Experience / Healthcare",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 8:36 AM CT (Dice datePosted)",
+        "Short summary": "The ideal candidate will lead complex, cross-functional projects focused on enhancing patient experience and improving healthcare service delivery. This role requires strong project leadership, stakeholder management, and communication skills, along with the ability to coordinate across technology teams, product teams, business units, and senior leadership. Focus: Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/5e336d93-37d8-484d-9298-c06e14526f5c",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "INSPYR Solutions",
+        "Title": "Project Manager: IV (Lead)",
+        "Role Category": "Project Manager",
+        "Salary": "$60 - $69 /hr",
+        "Posted date": "2026-12-07 3:26 PM CT (Dice datePosted)",
+        "Short summary": "Key Responsibilities Own program scope, milestones, dependencies, risks, decisions, remediation plans, and executive reporting. Lead the identification and removal of unnecessary, excessive, shared, local, default, orphaned, and backdoor credentials. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/eda16298-9439-4b9c-aba0-bdd83225068c",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "CitiusTech",
+        "Title": "Salesforce Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 8:39 AM CT (Dice datePosted)",
+        "Short summary": "5+ years of product management experience, with a strong track record in data platforms, enterprise SaaS, or platform/enablement product roles. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/4743ce91-9ad4-414b-b88e-942ebb9d6229",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "AspireIT Solutions",
+        "Title": "Salesforce Product Manager – Data Cloud",
+        "Role Category": "Product Manager",
+        "Salary": "$70 - $75 /hr",
+        "Posted date": "2026-12-07 8:08 AM CT (Dice datePosted)",
+        "Short summary": "Role: Salesforce Product Manager – Data Cloud Location: Remote Duration: 6+ months Key Requirements: 5+ years of Product Management experience in data platforms, enterprise SaaS, or platform products. This role may require background checks/work authorization verification. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/798f2704-a519-4d17-aa18-a25f2c06c87c",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Hexacorp",
+        "Title": "SAP Project Manager – SAP Basis & Merger Integration",
+        "Role Category": "Project Manager",
+        "Salary": "$80 - $90 /hr",
+        "Posted date": "2026-12-07 7:18 AM CT (Dice datePosted)",
+        "Short summary": "The candidate will manage complex SAP integration initiatives associated with mergers and acquisitions, ensuring successful system consolidation, infrastructure alignment, and business continuity. Key Responsibilities: Lead SAP Basis and merger integration projects. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/388d98eb-497c-4093-85fb-594dafec2d7d",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Eliassen Group",
         "Title": "Scrum Master",
         "Role Category": "Scrum Master",
         "Salary": "",
-        "Posted date": "2026-12-05 4:41 PM CT (1 day ago)",
-        "Short summary": "Stefanini is looking for a Scrum Master for San Francisco, CA/ SLC, CA (Hybrid). Coaches the team to address issues with Agile/Scrum processes and instills an Inspect & Adapt culture focused on continuous improvement. 3+ years of experience in an IT or software development environment, including at least 2 years of Scr; Focus: SAFe, Scrum, CSM, Agile, PI planning, backlog.",
+        "Posted date": "2026-12-07 4:01 PM CT (Dice datePosted)",
+        "Short summary": "Description: Remote Our client seeks a seasoned Scrum Master to lead scrum ceremonies, empower and coach software delivery teams, and facilitate cross-functional collaboration to deliver business value. Coach teams in self-organization using Scrum or Kanban to build ownership and accountability. Focus: SAFe, Scrum, Kanban, CSM, Agile, stakeholder management. Source: Dice.",
         "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4498920763/",
-        "First seen": "2026-12-06 4:41 PM CT"
+        "Direct link": "https://www.dice.com/job-detail/563f1369-cb14-47d5-a39a-6b462359822b",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Tekcel8",
+        "Title": "Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "",
+        "Posted date": "2026-12-07 8:33 AM CT (Dice datePosted)",
+        "Short summary": "Scrum Master – Healthcare Remote Experience: 3–7 Years | Domain: Healthcare IT Job Description Seeking a Scrum Master to facilitate Agile delivery and support healthcare technology teams in delivering quality software solutions. Required Skills & Responsibilities Facilitate daily stand-ups, sprint planning, sprint reviews, and retrospectives. Focus: SAFe, Scrum, Agile. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/0cf11540-d57a-4beb-b5ff-b0f23ffb2b53",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Voyager Technologies, Inc.",
+        "Title": "Senior IT Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-06 10:02 AM CT (Dice datePosted)",
+        "Short summary": "We tackle the most complex challenges to unlock new frontiers for human progress, fortify national security, and protect critical assets to lead in the race for technological and operational superiority from ground to space. And we're doing that with people who are wired to solve, build, adapt and lead. Focus: Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/764c6ab9-1413-4da0-aa47-b63d424b2c84",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "ENFRA",
+        "Title": "Senior Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "$101,610 - $135,645 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "With over 100 years of experience, we are a pillar of stability in the energy infrastructure industry and a leader in innovative energy solutions. Where the Product Manager executes against a defined roadmap, the Senior Product Manager sets it: identifying which operational workflows are worth transforming, framing the problem, building the case, and driving it through delivery and adoption with minimal... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/senior-product-manager/12941923",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "MongoDB",
+        "Title": "Senior Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "$95,000 - $187,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "As a Senior Program Manager, you will partner with TA leaders and colleagues across Recruiting Operations, HR Technology, Employee Experience, and other teams to build and improve recruiting programs. You will guide work from early planning through launch and ongoing improvement—bringing people together around clear goals, keeping work moving, and ensuring programs work well for the people who use them. Focus:... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/senior-program-manager/12942020",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Eliassen Group",
+        "Title": "Senior Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 4:02 PM CT (Dice datePosted)",
+        "Short summary": "Description: Remote Our client seeks a Senior Project Manager to lead a large, multi-year initiative for a North American water utility. The program spans water and wastewater treatment facilities across 13 states and focuses on establishing robust data collection practices, improving asset data quality, and implementing standardized processes to enable future enterprise systems modernization. Focus: stakeholder... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/e868d0eb-4469-4899-8e8c-2e7fce97c830",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Goldbelt Nighthawk",
+        "Title": "Senior Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$149,000 - $152,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Summary: The Project Manager-Senior provides overall management and technical coordination for IT O&M activities supporting EFMSS systems and associated applications. Responsibilities Essential Job Functions: Serve as the primary project management authority for assigned IT O&M activities. Focus: stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/senior-project-manager/12939135",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "The Michael J. Fox Foundation for Parkinson's Research",
+        "Title": "Senior Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$100,000 - $120,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Job Title: Senior Project Manager Position Summary: The Michael J. Fox Foundation for Parkinson’s Research (“the Foundation”) is seeking top talent for its Senior Project Manager role. Focus: stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/senior-project-manager/12945829",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Vaco by Highspring",
+        "Title": "Senior Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 12:34 PM CT (Dice datePosted)",
+        "Short summary": "This individual will partner directly with the Director of Technology Delivery to lead an enterprise Zoom Phone rollout across hospital locations, including fixing problems at existing sites, expanding to new sites and coordinating go-lives for new hospital openings. Responsibilities Lead the Zoom Phone rollout across live hospital locations, fixing setup issues and expanding to new sites. Focus: Scrum, Agile,... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/1fa36c57-c086-4fd0-8c3c-1feddcf9874f",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Resourcesoft, Inc.",
+        "Title": "Senior Project Manager, Infor M3 Implementation",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 4:16 PM CT (Dice datePosted)",
+        "Short summary": "With over two decades of industry experience, the Company has evolved as a front runner in enabling project optimization. We partner with leading organizations to provide technology solutions within the financial, insurance, education, government, publishing, healthcare and pharmaceutical domains. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/8cbe4127-4d6d-4039-8ba4-79283236d1df",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "ConfigUSA",
+        "Title": "Senior Technical Project Manager to lead strategic enterprise modernization and AI implementation",
+        "Role Category": "Project Manager",
+        "Salary": "$150 - $200 /hr",
+        "Posted date": "2026-12-07 8:38 AM CT (Dice datePosted)",
+        "Short summary": "Senior Technical Project Manager to lead strategic enterprise modernisation and AI implementation programmes for its global enterprise customers. This is a senior technical delivery leadership position requiring experience managing complex enterprise transformation initiatives across ERP, CRM, HCM, finance and operational platforms. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/23aa6b27-8844-47c6-8960-6ef8434d668b",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "On-Demand Group",
+        "Title": "Service360 Neuron7 Integration Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 3:52 PM CT (Dice datePosted)",
+        "Short summary": "Remote Service360 Neuron7 Integration Project Manager Lead a high-impact enterprise technology integration program in a fully remote, 10-month contract assignment. Apply today to bring your enterprise project or program management experience to a complex initiative with visible business impact. Focus: user stories. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/9e68ae2f-700f-4ef3-9137-22e1c3fb667d",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Samsara",
+        "Title": "Sr. Program Manager, Partner Operations & Experience",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "About the role: Samsara has several Strategic Partner programs that have the potential to drive significant growth for the company. Program Manager, Partner Operations & Experience, you will own how Samsara’s partners and Partner Account Managers (PAMs) work with us in an AI-first world. Focus: stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/sr-program-manager-partner-operations-experience/12935693",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Aita Consulting Services,Inc.",
+        "Title": "Sr. Technical Program Manager, Compliance Programs (Remote)",
+        "Role Category": "Program Manager",
+        "Salary": "$50 - $53 /hr",
+        "Posted date": "2026-12-07 10:12 AM CT (Dice datePosted)",
+        "Short summary": "Technical Program Manager, Compliance Programs Work Location: USA (Remote) JOB SUMMARY: As part of this role, you will lead strategic programs supporting Federal and regulated cloud environments, including IL5 and FedRAMP initiatives. ESSENTIAL DUTIES AND RESPONSIBILITIES As a Senior Technical Program Manager for IL5 and Federal Compliance, you will: Own the end-to-end planning, execution, and delivery of... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/b606064d-50ba-4290-a66c-64dd7ee6f4ca",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "ecoATM Gazelle",
+        "Title": "Staff Product Manager - Kiosk Ops",
+        "Role Category": "Product Manager",
+        "Salary": "$176,700 - $227,600 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "When you join our team, you will enjoy more than just a job, you will be empowered to develop and utilize your unique talents and skills to build a rewarding career while making a lasting, positive impact on the planet. Our Values and Leadership Behaviors About the Role We are hiring a Staff Product Manager to own the technology that keeps our kiosk fleet running, and the data that tells us why it stops. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/staff-product-manager-kiosk-ops/12943918",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Airbnb",
+        "Title": "Staff Technical Program Manager, App & Cloud Infrastructure",
+        "Role Category": "Program Manager",
+        "Salary": "$200,000 - $248,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "The Community You Will Join: Airbnb’s mission is to create a world where people can Belong Anywhere. As we grow to achieve that mission, we’re looking to add a technical, hands-on, and mission-driven Staff Technical Program Manager (TPM) to the Application & Cloud Infrastructure organization. Focus: stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/staff-technical-program-manager-app-cloud-infrastructure/12944636",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Remote",
+        "Location": "United States (Remote)",
+        "Company": "Indigo Slate",
+        "Title": "Talent Transformation Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Workplace Type: Remote We are seeking a Talent Transformation Program Manager who can upskill data and AI professionals in our customer organizations to accelerate their data and AI impact and innovation through data. The Talent Transformation Program Manager is designated for customers making strong investment in upskilling their global workforce on data + AI. 1+ years of experience in the field of Big Data, AI,... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/talent-transformation-program-manager/12943328",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Boise, ID",
+        "Company": "NovaLink Solutions",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 5:51 AM CT (Dice datePosted)",
+        "Short summary": "3+ years of experience in project management in a public health data, technology, or software environment. Strong organizational skills with the ability to manage multiple projects simultaneously. 3+ years of experience in project management in a public health data, technology, or software environm; Focus: Agile. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/dd93c276-442d-41a9-956c-c3348efda319",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Boston, MA",
+        "Company": "Mindlance",
+        "Title": "PeopleSoft FSCM Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$105 - $108 /hr",
+        "Posted date": "2026-12-07 8:59 AM CT (Dice datePosted)",
+        "Short summary": "This is a time-bound implementation assignment focused on project planning, execution, testing, cutover, go-live, and post-production stabilization (hypercare). The consultant will be responsible for coordinating business and technical teams, mitigating project risks, and ensuring successful adoption of the P2P solution across the organization. Focus: Scrum, Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/db6c7623-26c2-4694-929f-c2b06ae9c62a",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Boston, MA",
+        "Company": "Congensys Corp.",
+        "Title": "Senior Project Manager – Oracle PeopleSoft FSCM / Procure-to-Pay (P2P)",
+        "Role Category": "Project Manager",
+        "Salary": "$80 - $80 /hr",
+        "Posted date": "2026-12-07 5:03 PM CT (Dice datePosted)",
+        "Short summary": "The ideal candidate will have extensive experience managing large-scale ERP implementations, PeopleSoft FSCM projects, procurement workflows, vendor integrations, and end-to-end project delivery. Key Responsibilities Lead end-to-end implementation and integration of Procure-to-Pay (P2P) solutions within Oracle PeopleSoft FSCM. Focus: Scrum, Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/18f0d05d-dfd3-4e84-b8d2-72dde870e1f9",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Boston, Massachusetts",
+        "Company": "HarbourVest Partners",
+        "Title": "Associate, Project Manager (ECI)",
+        "Role Category": "Project Manager",
+        "Salary": "$120,000 - $140,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Job Description Summary For over forty years, HarbourVest has been home to a committed team of professionals with an entrepreneurial spirit and a desire to deliver impactful solutions to our clients and investing partners. Here, you will be encouraged to build on your strengths and acquire new skills and experiences. Focus: Agile, stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/associate-project-manager-eci/12940222",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Centennial, Colorado",
+        "Company": "Quantum",
+        "Title": "Product Manager - Active Scale",
+        "Role Category": "Product Manager",
+        "Salary": "$150,000 - $170,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Roadmap Definition & Execution Own and maintain the ActiveScale roadmap, balancing customer needs, competitive pressures, and engineering capacity. Partner with architects, QA, and UX teams to develop intuitive management workflows, dashboards, and API-driven integrations. Focus: user stories, stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/product-manager-active-scale/12945232",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Charlotte Metro",
+        "Company": "Axiom Path",
+        "Title": "Senior Agile Project Manager (Capital Markets & Middle Back Office Technology)",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 9:45 AM CT (11 hours ago)",
+        "Short summary": "The organization is advancing its enterprise delivery framework to create greater consistency across technology projects, Agile development teams, project governance, and portfolio management. Working alongside experienced technology leaders, engineers, Product Owners, and delivery professionals, this role will help strengthen project accountability, improve delivery visibility, and drive measurable business...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4490747836/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Cincinnati, OH",
+        "Company": "MAVLRA CORPORATION",
+        "Title": "Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 10:15 AM CT (Dice datePosted)",
+        "Short summary": "US-based Leads the whole program and is the main contact for the program Steering Committee. What you'll do Set up program governance: decision rights, reporting, escalation, risk and issue handling, change control and quality checkpoints. Focus: Agile. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/3c56c6aa-9223-42f0-95b2-6ceaba582942",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Cincinnati, OH",
+        "Company": "MAVLRA CORPORATION",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 10:18 AM CT (Dice datePosted)",
+        "Short summary": "US-based Runs day-to-day delivery for assigned workstreams under the Program Manager. Plan and lead requirements and JAD sessions across agencies, and record decisions and open items. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/e6da7d1f-7215-4a51-bf4a-8ace89f1de8f",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Clearfield, Utah",
+        "Company": "BAE Systems, Inc.",
+        "Title": "Program Manager for the Submarine Logistics and Refit Data System",
+        "Role Category": "Program Manager",
+        "Salary": "$136,000 - $231,200 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Job Description BAE Systems is seeking qualified candidates to fill the position of Program Manager for the SSP Logistics Engineering contract, supporting the SP206 Logistics Data Program Area. The Program Manager will be responsible for Cost, Schedule and Technical Performance of the projects and will participate in contract related efforts, business development efforts, corporate Program Performance Reviews,... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/program-manager-submarine-logistics-and-refit-data-system/12944615",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Columbus, OH",
+        "Company": "Nationwide",
+        "Title": "Consultant, Scrum Master - Pet",
+        "Role Category": "Scrum Master",
+        "Salary": "",
+        "Posted date": "2026-12-07 4:42 AM CT (16 hours ago)",
+        "Short summary": "If you’re passionate about being part of a dynamic organization that enables a Fortune 100 company with nearly $70 billion in annual sales to drive innovation and adopt new technologies that deliver business results, then Nationwide’s Technology team could be the place for you! AI Enablement and Adoption The Scrum Master helps the team responsibly adopt artificial intelligence (AI) and generative AI capabilities...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496454212/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Denver, Colorado",
+        "Company": "bet365",
+        "Title": "Senior Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$105,000 - $135,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Our focus on In-Play betting has solidified our market-leading position, offering an unmatched experience across 96 sports and 700,000 streaming events. Job Description As a Senior Project Manager, you will be responsible for driving the delivery of enterprise scale technology projects in a fast-paced environment. Focus: Agile, stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/senior-project-manager/12937254",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Everett, Washington",
+        "Company": "Fortive",
+        "Title": "Product Manager, Network Solutions",
+        "Role Category": "Product Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "The Product Manager, Network Solutions will have end-to-end ownership of an assigned networking model line, including product strategy, roadmap, lifecycle management, financial performance, customer requirements, and growth. Key Responsibilities Own the assigned model line end to end, including strategy, roadmap, positioning, pricing, lifecycle, revenue, margin, growth, and overall business performance. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/product-manager-network-solutions/12941371",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Foster City, CA",
+        "Company": "Pilvi Systems",
+        "Title": "Business Project Manager-Foster City, CA - W2 Role",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 10:12 AM CT (Dice datePosted)",
+        "Short summary": "Role: Business Project Manager Location: Foster City, CA (Hybrid) Client: HCL/Pharma Duration: 12 months EAD 100% Functional role. Provide focused delivery of all aspects of project management, project scope definition, risk management, adaptable project scheduling, resource hiring and management Change management and consistent project documentation and reporting. 3+ years of experience in managing large global... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/afadefde-9b97-4feb-88a2-6069afbbc5b8",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Greater Chicago Area",
+        "Company": "MMD Services",
+        "Title": "Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "$60.00/hr - $90.00/hr",
+        "Posted date": "2026-12-07 10:42 AM CT (10 hours ago)",
+        "Short summary": "Position Overview We are seeking an experienced Scrum Master/Agile Delivery Lead who combines hands-on Scrum and Kanban expertise with strong project management and delivery execution skills. Working in a leadership triad with the Technology Lead and Product Owner, this individual will share accountability for delivering business value and successfully executing technology initiatives. Focus: Scrum, Kanban,...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496477654/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Greensboro, NC",
+        "Company": "Sensiple Inc.",
+        "Title": "Technical Project Manager – OT Cybersecurity",
+        "Role Category": "Project Manager",
+        "Salary": "$60 - $65 /hr",
+        "Posted date": "2026-12-07 2:42 PM CT (Dice datePosted)",
+        "Short summary": "The ideal candidate will have strong technical project management experience, with the ability to coordinate cross-functional teams, manage project schedules and budgets, oversee vendor deliverables, and ensure successful project execution. This role involves working closely with engineering teams, site operations, cybersecurity teams, business stakeholders, and external vendors to deliver projects within... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/6970ca0f-5d53-483d-b41b-109f15bceaf8",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Greensboro, North Carolina",
+        "Company": "Opendoor",
+        "Title": "Homes Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "We're building the modern system of homeownership giving people the freedom to buy and sell on their own terms. We’ve built an end-to-end online experience that has already helped thousands of people and we’re just getting started. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/homes-project-manager/12943189",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Herndon, Virginia",
+        "Company": "BAE Systems, Inc.",
+        "Title": "IT Program Manager (Expert)",
+        "Role Category": "Program Manager",
+        "Salary": "$149,603 - $254,317 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "This program will deliver engineering services for network infrastructure as well as sophisticated enterprise computing infrastructure including end-point devices, data center hosted servers, multi-Cloud services as well as virtualized applications, and storage systems. This is a fast paced, challenging, and rewarding experience in which you are able to provide solutions on one of the most complex and high... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/it-program-manager-expert/12944623",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Herndon, Virginia",
+        "Company": "BAE Systems, Inc.",
+        "Title": "Scrum Master (Expert)",
+        "Role Category": "Scrum Master",
+        "Salary": "$149,603 - $254,317 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "This program delivers engineering services for network infrastructure and enterprise computing infrastructure including end-point devices, data center servers, multi-Cloud services, virtualized applications, and storage systems. As a Scrum Master on this program, you will have an opportunity to work on one of the most complex and high-profile programs within the government customer community. 11 years of... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/scrum-master-expert/12944591",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Indianapolis, IN",
+        "Company": "GSK Solutions Inc.",
+        "Title": "IT Project Manager (Hybrid Onsite)",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 9:30 AM CT (Dice datePosted)",
+        "Short summary": "The manager applies formal project management practices while maintaining enough technical understanding to work effectively with architects, developers, infrastructure and cybersecurity teams, vendors, and business leaders. The successful candidate is an experienced project leader who can bring structure to complex work, identify delivery issues early, communicate clearly with executives and technical teams, and... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/303731ee-bb16-4057-b070-dc6d8b2fe903",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Jersey City, New Jersey",
+        "Company": "JPMorganChase",
+        "Title": "Technical Project Manager II",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "As a Technical Project Manager II within Payments & Global Banking Technology, you will support strategic transformation, program governance, and operational excellence initiatives across the organization. The Information & Transformation Associate will support strategic transformation, program governance, and operational excellence initiatives across Payments & Global Banking Technology. Focus: stakeholder... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/technical-project-manager-ii/12941075",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Jersey City, New Jersey",
+        "Company": "JPMorganChase",
+        "Title": "Technical Project Manager III",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "As a Technical Project Manager III in our dynamic technology organization, you will help lead complex technology projects and programs that promote business goals and create value for clients, employees, and stakeholders. Your strong communication abilities will enable you to effectively collaborate with cross-functional teams and manage stakeholder relationships, ensuring alignment on project objectives and... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/technical-project-manager-iii/12941079",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Jersey City, NJ",
+        "Company": "Cyber Sphere LLC",
+        "Title": "Business Analyst/Project Manager - AI Infrastructure @ Jersey City, NJ - W2/Own corporaton - locals must",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 11:04 AM CT (Dice datePosted)",
+        "Short summary": "Job title: Business Analyst/Project Manager - AI Infrastructure Jersey City, NJ - only NJ/NY/CT Candidates on-site 3 days per week 4-10+yrs exp Skills: Key is AI Infra PM/BA experience - Managing AI Infra Projects (adding AI prods, apps and solutions to the Infra environment. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/9097b092-4934-4c4c-9c91-a1ba012cc702",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Lexington Park, Maryland",
+        "Company": "BAE Systems, Inc.",
+        "Title": "Tech Project Manager I",
+        "Role Category": "Project Manager",
+        "Salary": "$118,095 - $200,762 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Job Description BAE Systems is seeking a Project Manager who embraces challenges and is a motivated self-starter. These project team activities will include system design, procurement, fabrication, integration, testing and evaluation, installation, and fielding support for the C5ISR platforms. Focus: Scrum, Agile. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/tech-project-manager-i/12944627",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Los Altos, California",
+        "Company": "Afero",
+        "Title": "Senior Technical Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "$185,000 - $220,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "The platform is supported by elastic, multi-cloud services that deliver reliability and responsiveness, and a new software engineering model that unifies embedded, mobile, and cloud development. Job Summary: We are seeking a highly skilled and experienced Senior Technical Program Manager to join our team at Afero. Focus: Scrum, Agile, stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/senior-technical-program-manager/12946039",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Madison, WI",
+        "Company": "Chandra Technologies, Inc.",
+        "Title": "IT Project Manager/Business Analyst - HYBRID (CURRENT WI resident)",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 12:03 PM CT (Dice datePosted)",
+        "Short summary": "The Department of Natural Resources Information Technology (DNR IT) executive program is seeking applicants for an IT Project Manager position to support the Public Safety and Resource Protection (PSRP) program. The primary assignment will be the Records Management System (RMS) project, with responsibility for additional PSRP systems and IT projects as needs arise. Focus: Scrum, Kanban, Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/d24d3e2f-10d5-4059-997e-89bc259dbc25",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Madison, WI",
+        "Company": "IO Datasphere",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 12:23 PM CT (Dice datePosted)",
+        "Short summary": "Our client is looking for a Project Manager position to lead the planning, coordination, and delivery of and manage additional application, integration, enhancement, and modernization of projects as assigned. Tasks: · Partner with stakeholders to document business processes, gather and validate functional and nonfunctional requirements, and translate operational needs into actionable project deliverables. Focus:... Source: Dice.",
+        "Sponsorship note": "Mentions sponsorship/visa: s authorized to work in the US are encouraged to apply. We can accept H1b,, TN, and other valid work visas for IT. However, we cannot accept O",
+        "Direct link": "https://www.dice.com/job-detail/839cabb7-fdaa-4c7b-b7ca-82e92f002d4d",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Madison, WI",
+        "Company": "V-Soft Consulting Group, Inc",
+        "Title": "Project Manager II",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 2:43 PM CT (Dice datePosted)",
+        "Short summary": "Project Manager II Primary Location : Madison, WI V-Soft Consulting is currently hiring for a Project Manager II for our premier client in Madison, WI. Knowledge, Skills and Abilities Advanced knowledge of project management methodologies (Agile, Scrum, Kanban, Waterfall) and tools. Focus: Scrum, Kanban, Agile, user stories, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/72585897-fac8-452b-8ea7-997e09fa3d9b",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Minnetonka, MN",
+        "Company": "On-Demand Group",
+        "Title": "Senior Program Manager V",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 2:37 PM CT (Dice datePosted)",
+        "Short summary": "Senior Healthcare Program Manager V - Minnetonka, MN Lead high-impact healthcare transformation programs in a hybrid Minnetonka role with three onsite days per week. Partner with executive stakeholders across provider connectivity, the Epic Payer Platform, claims, and payment integrity initiatives while driving measurable business outcomes. Focus: Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/ffa781e6-43af-4493-aa45-b06a995aff4c",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Miramar, FL",
+        "Company": "Reveille Technologies",
+        "Title": "Technical Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 9:42 AM CT (Dice datePosted)",
+        "Short summary": "The ideal candidate should have experience managing end-to-end technology projects, coordinating cross-functional teams, and driving successful project execution. The candidate should possess practical knowledge or experience in at least one programming language, enabling effective communication with development teams, understanding technical challenges, and supporting technical decision-making. 10+ years of... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/34289372-c98b-497b-bfb0-781115ac8934",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "New York, New York",
+        "Company": "Datadog",
+        "Title": "Program Manager - Technical Solutions Enablement",
+        "Role Category": "Program Manager",
+        "Salary": "$89,000 - $118,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "The Technical Solutions (TS) Enablement team empowers Datadog’s global post-sales organization—including Support, Customer Success, and Sales Engineering—with the skills, tools, and resources they need to deliver world-class customer outcomes. As a TS Enablement Program Manager, you’ll own the design and execution of enablement programs that drive meaningful change across the TS organization. Focus: CSM,... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/program-manager-technical-solutions-enablement/12944292",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "New York, NY",
+        "Company": "NTT DATA Americas, Inc",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 11:09 AM CT (Dice datePosted)",
+        "Short summary": "NTT Data is looking for a Project Manager to join their team in New York City, New York. Minimum 10 years of experience managing large-scale technology or infrastructure programs, including planning, execution, governance, and delivery. 10 years of experience managing large-scale technology or infrastructure programs, including planning; Focus: Scrum, CSM, Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/bb152e62-899b-4858-8d4b-b15fc281ae39",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "New York, NY",
+        "Company": "Superhuman",
+        "Title": "Senior Technical Program Manager, Platform (Central Infrastructure)",
+        "Role Category": "Program Manager",
+        "Salary": "$192,000.00/yr - $268,000.00/yr",
+        "Posted date": "2026-12-07 8:49 AM CT (12 hours ago)",
+        "Short summary": "The newest product, Superhuman Go, builds on Grammarly’s ability to deliver help everywhere people work. The Opportunity Superhuman is a suite of great products, and what turns that collection into a cohesive experience is the platform underneath them. Focus: stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4464225754/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "New York, NY",
+        "Company": "InfoPeople Corp",
+        "Title": "Software Development Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 7:15 AM CT (Dice datePosted)",
+        "Short summary": "Need Developer turned Project Manager having computer science degree 10+ years of experience managing large-scale IT or digital transformation projects Proven delivery of enterprise programs totaling 10–15+ man-years of effort Experience wo. 10+ years of experience managing large-scale IT or digital transformation projects Proven delivery of e; Focus: Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/fd6dac9d-5111-438a-8686-daf6553084a0",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "New York, NY",
+        "Company": "Datadog",
+        "Title": "Technical Program Manager II",
+        "Role Category": "Program Manager",
+        "Salary": "$145,600—$182,000 USD",
+        "Posted date": "2026-12-07 4:48 AM CT (16 hours ago)",
+        "Short summary": "TPMs at Datadog see the problems hiding between teams, engineer away the work that shouldn’t require humans, and drive the company’s most technically complex and consequential bets to completion. About The Role Technical Program Management at Datadog operates at the intersection of engineering depth and organizational reach by driving high priority, cross-functional programs that are too complex and consequential...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4456739807/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "New York, NY",
+        "Company": "TIAA",
+        "Title": "UI / UX Designer and Project Manager - Brooklyn",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-06 7:07 PM CT (Dice datePosted)",
+        "Short summary": "UI / UX Designer and Project Manager The UI/UX Designer & Project Manager will lead the design and delivery of intuitive, high-performance user experiences across our Advisor Portal and other interfaces. You will translate complex investment management and operational workflows into elegant, efficient interfaces while driving cross-functional projects from concept through production. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/b6907fb0-cd4a-4eed-96a8-da1c0a7f12f5",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Newark, NJ",
+        "Company": "ComTec Information Systems",
+        "Title": "It Infrastructure Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 10:05 AM CT (Dice datePosted)",
+        "Short summary": "Title: IT Infrastructure Project Manager Location: Newark NJ (3 days on-site or more as needed) We are seeking an experienced IT Infrastructure Project Manager to lead multiple infrastructure projects from initiation and business case through implementation and closeout. The successful candidate will bring strong Waterfall project delivery experience, formal governance and stage-gate discipline, budget oversight,... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/018bb552-496e-4151-8557-b80fe2ca43aa",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "North Chicago, IL",
+        "Company": "Soojh AI Private Limited",
+        "Title": "Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 8:56 AM CT (Dice datePosted)",
+        "Short summary": "Candidates do not need TIBCO or Azure experience, provided they have experience managing enterprise-level IT migration projects. Client: Bio -Pharma Company Title: Senior Program Manager - Integration Modernization Location: North Chicago, IL · Work model: Hybrid, 3 to 4 days per week. Focus: SAFe, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/2ebb2e96-48ca-4e51-9e86-98cb893f62df",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Palo Alto, CA",
+        "Company": "Ford Motor Company",
+        "Title": "Sr Staff Technical Program Manager - IVI Platform",
+        "Role Category": "Program Manager",
+        "Salary": "$167,200-$316,600",
+        "Posted date": "2026-12-07 6:54 AM CT (14 hours ago)",
+        "Short summary": "Work closely with software engineers, system engineers, testing engineers, and product managers throughout the project lifecycle. Manage project schedules, identify blockers, potential issues and incongruencies, and clearly communicate them to stakeholders. 15+ years of experience in project, program or product management in software; Focus: Scrum, stakeholder management.",
+        "Sponsorship note": "Mentions sponsorship/visa: mation on salary and benefits, click here: https://fordcareers.co/LL5 Visa sponsorship is available for this position. Candidates for positions with Ford Mo",
+        "Direct link": "https://www.linkedin.com/jobs/view/4475326805/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Palo Alto, California",
+        "Company": "JPMorganChase",
+        "Title": "Lead Technical Program Manager -Transformation Delivery",
+        "Role Category": "Program Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "As a Lead Technical Program Manager at JPMorganChase within Infrastructure Platforms Foundational Services, you will drive the successful delivery of complex technology projects and programs that will help drive business goals across the firm. The Lead drives governance and delivery of complex Foundational Services transformation initiatives, translating strategic outcomes into integrated roadmaps, sequenced... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/lead-technical-program-manager-transformation-delivery/12932105",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Piketon, OH",
+        "Company": "Envision LLC.",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 2:01 PM CT (Dice datePosted)",
+        "Short summary": "Position Summary: We are seeking a highly organized and strategic Project Manager to lead and coordinate public health data modernization initiatives. This position will begin by updating the project plan in the first 45 days. 3+ years of experience in project management in a public health data, technology, or software environm; Focus: Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/57ec9db4-2c76-49b8-aa47-8cf13db236a0",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Redwood City, California",
+        "Company": "Revolution Medicines",
+        "Title": "Senior Clinical Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "$164,000 - $205,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Clinical Program Manager, you will be responsible for acting as a central contact for the Clinical Study Team(s) and assist with the execution and management of Revolution Medicines (RevMed) clinical trials. Be a team leader, providing guidance and oversight for the successful management of all aspects of clinical trials within timelines and designated program budgets. Focus: stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/senior-clinical-program-manager/12934837",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Rosemont, IL",
+        "Company": "MMD Services",
+        "Title": "Sr Scrum Master/Agile Delivery Lead",
+        "Role Category": "Scrum Master",
+        "Salary": "$70.00/hr - $85.00/hr",
+        "Posted date": "2026-12-07 9:42 AM CT (11 hours ago)",
+        "Short summary": "You will work alongside the Technology Lead and the Product Owner and share accountability for delivering business value. The organization is still building its Agile practice, so you will meet teams where they are and coach them forward. Focus: SAFe, Scrum, Kanban, CSM, Agile, backlog.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4496473415/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "San Diego, California",
+        "Company": "Ware Malcomb",
+        "Title": "Project Manager, Healthcare",
+        "Role Category": "Project Manager",
+        "Salary": "$106,000 - $125,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Our team-oriented, collaborative approach ensures that every project is a blend of visionary design, seamless project delivery, and we are actively engaged with both the community and the industry. Our experience encompasses a wide range of healthcare project types, which include medical office facilities, specialty clinics, and medical centers. 7+ years of experience in the field of Architecture or Interior... Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/project-manager-healthcare/12932909",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "San Francisco, CA",
+        "Company": "Infini-Tek",
+        "Title": "SCRUM MASTER-W2 ONLY",
+        "Role Category": "Scrum Master",
+        "Salary": "$65 - $73 /hr",
+        "Posted date": "2026-12-07 4:43 PM CT (Dice datePosted)",
+        "Short summary": "- Coaches the team to address issues with Agile/Scrum processes and instills an Inspect & Adapt culture focused on continuous improvement. - Protects the team from disruptions, unplanned work, and conflicting priorities that may impact Sprint and Program Increment objectives. Focus: Scrum, Agile, PI planning, backlog, user stories, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/a0b04841-04cb-41c7-9129-205e5d0424ee",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "San Jose, CA",
+        "Company": "Roku",
+        "Title": "Senior Technical Program Manager - The Roku Channel",
+        "Role Category": "Program Manager",
+        "Salary": "$156,600 - $300,400",
+        "Posted date": "2026-12-07 4:52 PM CT (4 hours ago)",
+        "Short summary": "We offer you the opportunity to delight millions of TV streamers around the world while gaining meaningful experience across a variety of disciplines. Roku pioneered streaming to the TV and continues to innovate and lead the industry. Focus: Agile, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4499442612/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "San Jose, California",
+        "Company": "Western Digital",
+        "Title": "Global Incentives Compensation Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "$134,800 - $17,970,000 /yr",
+        "Posted date": "2026-12-07 7:16 PM CT (29 minutes ago, Built In)",
+        "Short summary": "We combine deep engineering expertise with global-scale manufacturing to deliver the storage systems that make AI possible, powering hyperscale data centers, cloud platforms, and enterprise infrastructure worldwide. Job Description We are seeking an experienced and detail-oriented Global Incentive Program Manager to join our Total Rewards team. Focus: stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/global-incentives-compensation-program-manager/12947823",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Santa Clara, California",
+        "Company": "Reevo",
+        "Title": "Builder - Senior/Staff Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "Your experience and brilliance equips you to zero in on what matters most, delivering clear insights that help the team set and adjust priorities effectively. You have strong opinions, and you’re able to push forward to deliver results. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/builder-senior-staff-product-manager/12934321",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Schaumburg, Illinois",
+        "Company": "Experian",
+        "Title": "Senior Program Manager, Client Operations",
+        "Role Category": "Program Manager",
+        "Salary": "$92,562 - $160,440 /yr",
+        "Posted date": "2026-12-07 7:11 PM CT (34 minutes ago, Built In)",
+        "Short summary": "Job Description As the Senior Program Manager, Client Operations, for FSD, you will guide multiple complex client implementations and important strategic programs. You will partner with banks, credit unions, fintechs, and telecommunications companies—to provide impactful solutions and ensure successful outcomes. Focus: Agile. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/senior-program-manager-client-operations/12947762",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Seattle, WA",
+        "Company": "QUANTUM TECHNOLOGIES LLC",
+        "Title": "Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$70 - $92 /hr",
+        "Posted date": "2026-12-07 4:33 PM CT (Dice datePosted)",
+        "Short summary": "Experience managing technology deployments, releases, upgrades, and enhancements. Strong stakeholder communication and project management skills. 12+ years of experience managing technical projects, preferably in Manufacturing Technology or Data Ana; Focus: SAFe, Scrum, CSM, Agile, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Mentions sponsorship/visa: ontract Client: To Be Discussed Later Work Authorization: US-Citizen, H-1B, OPT-EAD, GC-EAD Job Description: We are looking for a mid-level Proj",
+        "Direct link": "https://www.dice.com/job-detail/4af749fa-8003-4db1-9723-38814ce9fd19",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Springfield, MA",
+        "Company": "Mindlance",
+        "Title": "IT Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$65 - $70 /hr",
+        "Posted date": "2026-12-07 4:54 PM CT (Dice datePosted)",
+        "Short summary": "The ideal candidate should have strong project management fundamentals, excellent stakeholder management skills, and hands-on experience working across Agile, Waterfall and Hybrid delivery environments. Key Responsibilities - Lead and coordinate cross-functional project teams across business, technology and vendor workstreams. 4+ years of experience in IT Project / Program Management, preferably managing large... Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/875ee027-2b5a-46d3-8615-014f713418b3",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Sunnyvale, CA",
+        "Company": "Uber",
+        "Title": "Staff Technical Program Manager - Program Management (Tech)",
+        "Role Category": "Program Manager",
+        "Salary": "$211,000 per year",
+        "Posted date": "2026-12-06 8:54 PM CT (1 day ago)",
+        "Short summary": "As a Staff Technical Program Manager, you will lead the charge in building and scaling complex, enterprise-grade technical systems. You will own the end-to-end execution of high-impact technical programs that power critical infrastructure and strategic initiatives for global customers. 7+ years of experience in technical program management or engineering operations; Focus: Agile, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4489351288/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "Tampa, FL",
+        "Company": "The Depository Trust & Clearing Corporation (DTCC)",
+        "Title": "Scrum Master Associate Director",
+        "Role Category": "Scrum Master",
+        "Salary": "",
+        "Posted date": "2026-12-06 8:42 PM CT (1 day ago)",
+        "Short summary": "The Impact You Will Have In This Role The Scrum Master Associate Director is a servant leader with a growth mindset, responsible for facilitating squad delivery while ensuring proper governance of process. They are responsible for acting as a trusted coach, guiding the squad during ceremonies, removing impediments, and embodying Our Ways of Working. Focus: Scrum, Agile, backlog, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4483116576/",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "United States",
+        "Company": "Experian",
+        "Title": "Lead Technical Project Manager",
+        "Role Category": "Project Manager",
+        "Salary": "$119,219 - $214,594 /yr",
+        "Posted date": "2026-12-07 7:11 PM CT (34 minutes ago, Built In)",
+        "Short summary": "Job Description The Lead Technical Project Manager drives projects that deliver rich decisioning, analytics, fraud detection, and identity solutions. This is an opportunity to join a group of project managers who create solutions for the top financial institutions in North America. 6+ years of experience in technical project or program management, including experience managing proje; Focus: Scrum, Agile. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/lead-technical-project-manager/12947768",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "United States",
+        "Company": "NVIDIA",
+        "Title": "Principal Product Manager - Geospatial Data Processing",
+        "Role Category": "Product Manager",
+        "Salary": "$232,500 - $442,000 /yr",
+        "Posted date": "2026-12-07 (Built In datePosted)",
+        "Short summary": "As you plan your future, see what we can offer to you and your family www.nvidiabenefits.com/ #LI-Hybrid Your base salary will be determined based on your location, experience, and other objective job-related factors. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/principal-product-manager-geospatial-data-processing/12934291",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "United States",
+        "Company": "Experian",
+        "Title": "Senior Product Manager",
+        "Role Category": "Product Manager",
+        "Salary": "$92,562 - $160,440 /yr",
+        "Posted date": "2026-12-07 7:10 PM CT (35 minutes ago, Built In)",
+        "Short summary": "Job Description The Senior Product Manager, Batch Operations, will manage and grow Experian Health's Batch Extract, Transform, Load (ETL) solutions, driving new Batch ETL services and product enhancements and supporting go-to-market strategies. You will guide an engineering team to deliver new features and capabilities. Focus: user stories. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/senior-product-manager/12947763",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "United States",
+        "Company": "Experian",
+        "Title": "Technical Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "$103,669 - $179,693 /yr",
+        "Posted date": "2026-12-07 7:10 PM CT (35 minutes ago, Built In)",
+        "Short summary": "Job Description We are looking for a Technical Program Manager (TPM) to lead complex technology programs, B2B client onboarding, and enterprise data product initiatives. You will partner with Product, Engineering, Architecture, Operations, and client-facing teams to keep work clear, on track, and accountable. Focus: Scrum, Kanban, Agile, stakeholder management. Source: Built In.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://builtin.com/job/technical-program-manager/12947754",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "United States (Remote)",
+        "Company": "Thinkbyte Consulting, Inc.",
+        "Title": "Sr Retail Technology Project Manager POS & Oracle Retail Integrations",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 9:16 AM CT (Dice datePosted)",
+        "Short summary": "Required qualifications Retail Technology: retail technology initiatives or POS integrations or retail applications or related implementations (5+ years) Oracle Retail Customer Engagement and Pricing Oracle Retail Integrations Retail POS an. Focus: stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/e08118dc-717f-4291-a481-787d55d5cabb",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "United States (Remote)",
+        "Company": "Apetan Consulting",
+        "Title": "Urgent Opening for Project Manager I - Banking Integration & Data Migration",
+        "Role Category": "Project Manager",
+        "Salary": "",
+        "Posted date": "2026-12-07 3:22 PM CT (Dice datePosted)",
+        "Short summary": "Actual banking or financial services systems integration/migration experience is essential. Banking employment alone, general PM experience or unrelated ERP/cloud migrations will not establish fit. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/a05fb551-f96c-453b-b658-8a6f6c0467a4",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Other",
+        "Work Type": "Hybrid",
+        "Location": "United States (Remote)",
+        "Company": "Apetan Consulting",
+        "Title": "Urgent Opening for Senior SAFe Agile Scrum Master",
+        "Role Category": "Scrum Master",
+        "Salary": "",
+        "Posted date": "2026-12-07 3:10 PM CT (Dice datePosted)",
+        "Short summary": "Key Responsibilities Agile Leadership & Delivery Serve as Scrum Master for one or more Agile teams operating within a SAFe Agile Release Train (ART). Facilitate Scrum ceremonies including Sprint Planning, Daily Standups, Sprint Reviews, Retrospectives, and Backlog Refinement. 8+ years of experience as a Scrum Master in Agile delivery environments; Focus: SAFe, Scrum, CSM, Agile, PI planning, backlog. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/a3ab640e-57a8-4d6d-960f-4409c78b47ac",
+        "First seen": "2026-12-07 6:57 PM CT",
+        "New this run": "yes"
       }
     }
   ]
