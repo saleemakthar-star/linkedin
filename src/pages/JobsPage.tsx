@@ -108,7 +108,7 @@ export function JobsPage() {
             </p>
           </div>
           <p className="mt-4 max-w-2xl text-[#f6f1e6]/75">
-            Roles posted in the last 48 hours. Product Owner listings and other Agile roles. Portland metro roles are listed first — Portland, Beaverton, Hillsboro, and Vancouver, WA — then remote, hybrid, and on-site.
+            Roles posted in the last 48 hours. Product Owner listings and other Agile roles. Portland OR roles are listed first, then Texas, then Georgia, then the rest.
           </p>
         </div>
       </section>
@@ -121,9 +121,11 @@ export function JobsPage() {
           </p>
         ) : null}
 
-        <section aria-label="Snapshot totals" className="grid gap-3 sm:grid-cols-2 xl:grid-cols-5">
+        <section aria-label="Snapshot totals" className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           <Kpi label="Total roles" value={String(stats.total)} note="Posted in the last 48 hours" />
-          <Kpi label="Portland metro" value={String(stats.portland)} note="Portland, Beaverton, Hillsboro, Vancouver WA" />
+          <Kpi label="Portland OR" value={String(stats.portland)} note="Priority Portland OR" />
+          <Kpi label="Texas" value={String(stats.texas)} note="Priority Texas" />
+          <Kpi label="Georgia" value={String(stats.georgia)} note="Priority Georgia" />
           <Kpi label="Remote / hybrid / on-site" value={`${stats.remote} / ${stats.hybrid} / ${stats.onsite}`} note="Workplace mix" />
           <Kpi label="Pay listed" value={String(stats.pay)} note="Roles with a salary or range" />
           <Kpi label="New this run" value={String(stats.fresh)} note="New since the last run" />

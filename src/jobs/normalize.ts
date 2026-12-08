@@ -266,7 +266,7 @@ export function sortJobs(jobs: Job[], sort: SortKey, direction: 'asc' | 'desc') 
   list.sort((a, b) => {
     if (sort === 'default') {
       return (
-        Number(b.portland) - Number(a.portland) ||
+        regionRank(a.priority) - regionRank(b.priority) ||
         WORK_RANK[a.workType] - WORK_RANK[b.workType] ||
         a.location.localeCompare(b.location) ||
         a.title.localeCompare(b.title)
@@ -289,13 +289,22 @@ function sortValue(job: Job, sort: SortKey) {
   return job.postedLabel
 }
 
+function regionRank(priority: string) {
+  if (/portland/i.test(priority)) return 0
+  if (priority === 'Texas') return 1
+  if (priority === 'Georgia') return 2
+  return 3
+}
+
 export function kpis(jobs: Job[]) {
   return {
     total: jobs.length,
     remote: jobs.filter((job) => job.workType === 'Remote').length,
     hybrid: jobs.filter((job) => job.workType === 'Hybrid').length,
     onsite: jobs.filter((job) => job.workType === 'On-site').length,
-    portland: jobs.filter((job) => job.portland).length,
+    portland: jobs.filter((job) => job.priority === 'Portland OR' || job.portland).length,
+    texas: jobs.filter((job) => job.priority === 'Texas').length,
+    georgia: jobs.filter((job) => job.priority === 'Georgia').length,
     pay: jobs.filter((job) => hasPay(job.salary)).length,
     fresh: jobs.filter((job) => job.isNew).length,
   }

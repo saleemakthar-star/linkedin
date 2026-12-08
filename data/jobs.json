@@ -1,7 +1,75 @@
 {
-  "updatedAt": "2026-12-07T22:40:00.000Z",
+  "updatedAt": "2026-12-08T00:24:00.000Z",
   "source": "jobs_snapshot.txt",
   "jobs": [
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Remote",
+        "Location": "Irving, TX",
+        "Company": "Gartner",
+        "Title": "MDM Product Owner (SQL)",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-05 4:36 PM CT (1 day ago)",
+        "Short summary": "About this role: Gartner is seeking an experienced Product Owner for Master Data Management within the Chief Data and Analytics Office. This role will be a Product Owner for Gartner’s Enterprise/Account customer data domains supporting process improvements, data management and execution of large- and small-scale initiatives. Focus: Scrum, Agile, backlog, user stories, stakeholder management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4472514985/",
+        "First seen": "2026-12-06 4:41 PM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Remote",
+        "Location": "Plano, TX",
+        "Company": "Hyundai Capital America",
+        "Title": "Digital Product Owner (Dealer Portal)",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-05 4:35 PM CT (1 day ago)",
+        "Short summary": "Job Description The Digital Product Owner manages the product backlog and delivery priorities to maximize business value. Responsibilities Backlog Ownership & Prioritization Gather and translate business requirements into user stories, acceptance criteria, and supporting artifacts. 5–7 years of experience in digital product management, business strategy, business analysis, or related; Focus: SAFe, Agile, backlog,...",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4492234386/",
+        "First seen": "2026-12-06 4:41 PM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "Dallas, TX",
+        "Company": "Aivanta Tech Inc",
+        "Title": "AI Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 12:09 PM CT (Dice datePosted)",
+        "Short summary": "Owns delivery of eight executive-approved AI initiatives as a measured portfolio; sits between the CIO, CSO and CISO and engineering; owns backlog and delivery sequence, scopes each initiative into problem statement, users, success metrics, user stories and acceptance criteria, and runs sprint planning, reviews and demos. 10+ years product ownership/management incl. 2+ shipping GenAI/ML/automation products; LLM fluency; value metrics; Scrum/Kanban, Jira or Azure DevOps. 12+ month contract; local Dallas candidates prioritized. Focus: Scrum, Agile, backlog, user stories, AI. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/f076faed-4332-4428-82fa-f6a1a16635ea",
+        "First seen": "2026-12-07 6:24 PM CT"
+      }
+    },
+    {
+      "tab": "Product Owner",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "Fort Worth, TX",
+        "Company": "SansuTek Inc.",
+        "Title": "Sr. Product Owner",
+        "Role Category": "Product Owner",
+        "Salary": "",
+        "Posted date": "2026-12-07 8:58 AM CT (Dice datePosted)",
+        "Short summary": "Digital Experimentation Team within Digital Customer Experience; manages and delivers the digital experimentation program: designs, executes and analyzes A/B tests, sets measurement best practices using statistical methods, identifies site testing opportunities that increase conversion or revenue, and works with vendors and analytics teams on reporting. Experiment design, causal inference, statistics, Python/R, SQL; Adobe Target/Analytics a plus. Contract. Focus: experimentation, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/9b439e6e-0876-4adf-b421-5bd121e10753",
+        "First seen": "2026-12-07 6:24 PM CT"
+      }
+    },
     {
       "tab": "Product Owner",
       "fields": {
@@ -60,7 +128,7 @@
         "Work Type": "Remote",
         "Location": "Grand Rapids, MI",
         "Company": "Corewell Health",
-        "Title": "Agile Product Owner  Pharmacy Product",
+        "Title": "Agile Product Owner Pharmacy Product",
         "Role Category": "Product Owner",
         "Salary": "",
         "Posted date": "2026-12-05 4:33 PM CT (1 day ago)",
@@ -118,23 +186,6 @@
         "Short summary": "The actual salary for this position will be determined by a number of factors, including the scope, complexity and location of the role; the skills, education, training, credentials and experience of the candidate; and other conditions of employment. As part of our comprehensive compensation and benefits program, employees are also eligible for performance-based cash incentive awards. Focus: Agile, backlog,...",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4481963776/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Remote",
-        "Location": "Irving, TX",
-        "Company": "Gartner",
-        "Title": "MDM Product Owner (SQL)",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:36 PM CT (1 day ago)",
-        "Short summary": "About this role: Gartner is seeking an experienced Product Owner for Master Data Management within the Chief Data and Analytics Office. This role will be a Product Owner for Gartner’s Enterprise/Account customer data domains supporting process improvements, data management and execution of large- and small-scale initiatives. Focus: Scrum, Agile, backlog, user stories, stakeholder management.",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4472514985/",
         "First seen": "2026-12-06 4:41 PM CT"
       }
     },
@@ -237,23 +288,6 @@
         "Short summary": "Overview The Technical Product Owner will play an important part in managing Sprouts’ product domains focusing on the end-to-end software lifecycle for Supply Chain Distribution and Transportation. This role works across multiple levels of stakeholders to prioritize and manage product features, coordinate with development teams, solve complex challenges, and ensure strategic alignment to business objectives. 3-5...",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4498880378/",
-        "First seen": "2026-12-06 4:41 PM CT"
-      }
-    },
-    {
-      "tab": "Product Owner",
-      "fields": {
-        "Priority": "Other",
-        "Work Type": "Remote",
-        "Location": "Plano, TX",
-        "Company": "Hyundai Capital America",
-        "Title": "Digital Product Owner (Dealer Portal)",
-        "Role Category": "Product Owner",
-        "Salary": "",
-        "Posted date": "2026-12-05 4:35 PM CT (1 day ago)",
-        "Short summary": "Job Description The Digital Product Owner manages the product backlog and delivery priorities to maximize business value. Responsibilities Backlog Ownership & Prioritization Gather and translate business requirements into user stories, acceptance criteria, and supporting artifacts. 5–7 years of experience in digital product management, business strategy, business analysis, or related; Focus: SAFe, Agile, backlog,...",
-        "Sponsorship note": "Not stated in posting",
-        "Direct link": "https://www.linkedin.com/jobs/view/4492234386/",
         "First seen": "2026-12-06 4:41 PM CT"
       }
     },
@@ -421,7 +455,7 @@
         "Role Category": "Project Manager",
         "Salary": "",
         "Posted date": "2026-12-07 3:56 PM CT (34 minutes ago)",
-        "Short summary": "DCI Engineers is seeking a Senior Civil Engineering Project Manager in our Portland, OR office. You’ll apply your civil engineering degree and hands-on experience to lead complex building projects, mentor junior engineers, collaborate across teams, and develop lasting client relationships. 35+ years of experience , we’ve built a firm that challenges employees to step outside the box, provide.",
+        "Short summary": "DCI Engineers is seeking a Senior Civil Engineering Project Manager in our Portland, OR office. You’ll apply your civil engineering degree and hands-on experience to lead complex building projects, mentor junior engineers, collaborate across teams, and develop lasting client relationships. 35+ years of experience, we’ve built a firm that challenges employees to step outside the box, provide.",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4444774262/",
         "First seen": "2026-12-07 4:40 PM CT"
@@ -438,7 +472,7 @@
         "Role Category": "Project Manager",
         "Salary": "",
         "Posted date": "2026-12-05 10:25 PM CT (18 hours ago)",
-        "Short summary": "DCI Engineers is seeking a Structural Engineering Project Manager in our Portland, OR office. You’ll apply your structural engineering degree and hands-on experience to lead complex building projects, mentor junior engineers, collaborate across teams, and develop lasting client relationships. 35+ years of experience , we’ve built a firm that challenges employees to step outside the box, provide.",
+        "Short summary": "DCI Engineers is seeking a Structural Engineering Project Manager in our Portland, OR office. You’ll apply your structural engineering degree and hands-on experience to lead complex building projects, mentor junior engineers, collaborate across teams, and develop lasting client relationships. 35+ years of experience, we’ve built a firm that challenges employees to step outside the box, provide.",
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4491589113/",
         "First seen": "2026-12-06 4:41 PM CT"
@@ -668,7 +702,41 @@
     {
       "tab": "Other Agile Roles",
       "fields": {
-        "Priority": "Other",
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "Austin, TX",
+        "Company": "Care IT Services Inc",
+        "Title": "Cybersecurity Program Manager (W2)",
+        "Role Category": "Program Manager",
+        "Salary": "$70 - $75",
+        "Posted date": "2026-12-07 8:04 AM CT (Dice datePosted)",
+        "Short summary": "Recovery Program Lead for enterprise technology restoration: stands up and runs the Enterprise Restoration Command Center, owns the master recovery schedule and dependency plan, and coordinates executives, incident response/forensic firms, systems integrators and technical teams; transitions to hardening and DR improvement after restoration. Experience with ransomware/cyber restoration, NIST CSF, PMP/ITIL a plus; public sector/State of Texas experience preferred. W2 contract. Focus: program governance, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/c863eadc-f598-4231-8d1f-e3b79d84b943",
+        "First seen": "2026-12-07 6:24 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Texas",
+        "Work Type": "Hybrid",
+        "Location": "Austin, TX",
+        "Company": "PRIMUS Global Services Inc.",
+        "Title": "Cybersecurity Program Manager, Austin, TX (Hybrid)",
+        "Role Category": "Program Manager",
+        "Salary": "$60 - $70",
+        "Posted date": "2026-12-07 10:59 AM CT (Dice datePosted)",
+        "Short summary": "Leads enterprise technology recovery: establishes a restoration command center, maintains the recovery schedule, and coordinates technical teams, vendors and leadership through readiness reviews and production cutovers. Experience leading enterprise programs and cyber recovery, major incident response or disaster recovery; executive briefings under pressure. Hybrid contract; onsite during active recovery. Public sector, NIST CSF, PMP/ITIL a plus. Focus: program governance, stakeholder management. Source: Dice.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.dice.com/job-detail/1781f51d-efb2-4336-a248-8e555487d3ee",
+        "First seen": "2026-12-07 6:24 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Georgia",
         "Work Type": "Remote",
         "Location": "Atlanta, GA",
         "Company": "Ameris Bank",
@@ -680,6 +748,23 @@
         "Sponsorship note": "Not stated in posting",
         "Direct link": "https://www.linkedin.com/jobs/view/4456004389/",
         "First seen": "2026-12-07 4:40 PM CT"
+      }
+    },
+    {
+      "tab": "Other Agile Roles",
+      "fields": {
+        "Priority": "Georgia",
+        "Work Type": "Remote",
+        "Location": "Georgia",
+        "Company": "MiniMed",
+        "Title": "Technical Sourcing Program Manager",
+        "Role Category": "Program Manager",
+        "Salary": "$107,000 - $183,000 USD",
+        "Posted date": "2026-12-07 1:05 PM CT (5 hours ago)",
+        "Short summary": "New Product Introduction (NPI) Strategic Sourcing Program Manager; primary supplier-management for NPI teams, aligning suppliers, materials, capacity, cost, quality and supply risk to support product development, on-time launch and transition to full-scale production through the first 12-18 months of commercialization. US-based fully remote role; travel up to 25%. Application window closes Dec 11, 2026. Focus: stakeholder management, supplier management.",
+        "Sponsorship note": "Not stated in posting",
+        "Direct link": "https://www.linkedin.com/jobs/view/4497864478/",
+        "First seen": "2026-12-07 6:24 PM CT"
       }
     },
     {
